@@ -3,7 +3,8 @@ Follow the instructions below.
 
 1. Open options 
 2. Open controls 
-3. Find parameter mod FancyMenu "Toggle Customization Overlay" and put the best key for you (default key z | means click CTRL + ALT + Z in main menu)
+3. Find parameter mod FancyMenu "Toggle Customization Overlay" and put the best key for you.
+(default key z | means click CTRL + ALT + Z in main menu)
 ![](https://media.discordapp.net/attachments/517734448008134686/870197525527822416/unknown.png)
 4. Find and click button "Current Menu"
 ![](https://media.discordapp.net/attachments/517734448008134686/870198218556833812/unknown.png?width=1440&height=461)
