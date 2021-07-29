@@ -30,4 +30,4 @@
 
 11. Удостоверьтесь, что плащ в главном меню был изменен, после чего закройте `"Customization Overlay"`, тем же сочетанием клавиш.
 # 
-### [- Список всех доступных плащей](https://minecraftcapes.net/gallery/special-capes)
+### [- Список всех доступных плащей для главного меню](https://minecraftcapes.net/gallery/special-capes)
