@@ -1,5 +1,5 @@
-Do you have a question about how to change the raincoat in the main menu?
-Follow the instructions below.
+# Do you have a question about how to change the raincoat in the main menu?
+### Follow the instructions below.
 
 1. Open options 
 2. Open controls 
@@ -29,3 +29,5 @@ Follow the instructions below.
 ![](https://media.discordapp.net/attachments/517734448008134686/870204922753351690/unknown.png?width=1440&height=462)
 
 11. We make sure that the raincoat in the main menu has been changed, after which we close the `"Customization Overlay"` with the same keyboard shortcut.
+# 
+### [- List of all available capes](https://minecraftcapes.net/gallery/special-capes)
