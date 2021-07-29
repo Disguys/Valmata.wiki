@@ -14,7 +14,7 @@
 5. Нажмите следующие кнопки `"Layouts"` > `"Manage Layouts"` > `"menu"` > `"Edit"`
 ![](https://cdn.discordapp.com/attachments/517734448008134686/870200204211679262/unknown.png)
 
-6. Нажмите ПКМ по вашему скину и нажмите следующие кнопки  `"Set Cape"` > `"Local Texture"`
+6. Нажмите ПКМ по вашему скину, после чего следующие кнопки  `"Set Cape"` > `"Local Texture"`
 ![](https://cdn.discordapp.com/attachments/517734448008134686/870200780710379550/unknown.png)
 7. Нажмите кнопку `"Choose File"`
 
