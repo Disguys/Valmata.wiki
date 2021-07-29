@@ -29,5 +29,5 @@
 ![](https://media.discordapp.net/attachments/517734448008134686/870204922753351690/unknown.png?width=1440&height=462)
 
 11. Удостоверьтесь, что плащ в главном меню был изменен, после чего закройте `"Customization Overlay"`, тем же сочетанием клавиш.
-
-### (Список всех доступных плащей)[https://minecraftcapes.net/gallery/special-capes]
+# 
+### [- Список всех доступных плащей](https://minecraftcapes.net/gallery/special-capes)
