@@ -7,10 +7,13 @@ Follow the instructions below.
 
 (default key z | means click CTRL + ALT + Z in main menu)
 ![](https://media.discordapp.net/attachments/517734448008134686/870197525527822416/unknown.png)
+
 4. Find and click button "Current Menu"
 ![](https://media.discordapp.net/attachments/517734448008134686/870198218556833812/unknown.png?width=1440&height=461)
+
 5. Then click the following buttons `"Layouts"` > `"Manage Layouts"` > `"menu"` > `"Edit"`
 ![](https://cdn.discordapp.com/attachments/517734448008134686/870200204211679262/unknown.png)
+
 6. Then click RCM on your skin and click buttons `"Set Cape"` > `"Local Texture"`
 ![](https://cdn.discordapp.com/attachments/517734448008134686/870200780710379550/unknown.png)
 7. Click button `"Choose File"`
