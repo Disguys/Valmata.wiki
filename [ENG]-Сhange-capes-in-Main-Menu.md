@@ -1,4 +1,4 @@
-# Do you have a question about how to change the raincoat in the main menu?
+# Do you have a question about how to change the cape in the main menu?
 ### Follow the instructions below.
 
 1. Open options 
