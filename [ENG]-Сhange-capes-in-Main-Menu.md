@@ -30,4 +30,4 @@
 
 11. We make sure that the raincoat in the main menu has been changed, after which we close the `"Customization Overlay"` with the same keyboard shortcut.
 # 
-### [- List of all available capes](https://minecraftcapes.net/gallery/special-capes)
+### [- List of all available capes for main menu](https://minecraftcapes.net/gallery/special-capes)
