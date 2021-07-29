@@ -1,6 +1,7 @@
-ENG: Welcome to Vanilla ModPack - Wiki.
+ENG: Welcome to Wiki - Vanilla ModPack.
 
-RU: Добро пожаловать в Vanilla ModPack - Wiki.
+[How do I change cape in the Main Menu?](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BENG%5D-Сhange-capes-in-Main-Menu)
 
-https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BENG%5D-Сhange-capes-in-Main-Menu
-https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BRU%5D-Смена-плащей-в-Главном-Меню
+RU: Добро пожаловать в Википедию - Vanilla ModPack.
+
+[Как сменить плащ в Главном Меню?](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BRU%5D-Смена-плащей-в-Главном-Меню)
