@@ -147,4 +147,6 @@ Some mods require the Fabric Renderer API to work, Canvas supports it, but Sodiu
 
 [Requires the Fabric Renderer API]: #compatibility
 
-[Indium]: https://modrinth.com/mod/indium "Indium Modrinth's Page"
+[Indium]: https://modrinth.com/mod/indium "Indium Modrinth's Page"\
+
+[Original article from LambdAurora](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754).
