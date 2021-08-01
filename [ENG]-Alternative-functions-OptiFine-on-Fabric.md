@@ -5,10 +5,6 @@ Also worth noting that OptiFine natively doesn't support Fabric and it's hard to
 
 In the modern Minecraft era, with Fabric's community effort, modders have begun to create alternatives for most of OptiFine's features to allow players to maintain better performance, better mod compatibility, and better support.
 
-[OptiFabric: A note about the 1.16 crashes][optifabric_issue]
-
-[optifabric_issue]: https://github.com/modmuss50/OptiFabric/issues/242
-
 # Alternatives
 
 - [Connected Block Textures (CBT)][cbt] - CTM
@@ -70,12 +66,15 @@ In the modern Minecraft era, with Fabric's community effort, modders have begun 
 - [Sodium] - performance improvements [(even better than OptiFine)](https://youtu.be/0fAB6pJK6U4) but no "fancy" options (if you want "fancy" options look for Canvas Renderer)
   - Available for: 1.16 -> 1.17
   - For Fabric Renderer API, [look here](#compatibility).
+- [Hydrogen] - Reduces the memory usage of the game in more modded scenarios.
+  - Available for: 1.16 -> 1.17
 - [Canvas Renderer][canvas] - shaders and performance improvements
   - 1.16 (abandonned), 1.17 (active)
 - [Cull Particles] - unneeded if Sodium is installed.
 - [Dynamic FPS] - Reduces renders when unfocused to decrease CPU/GPU usage.
 
 [Sodium]: https://modrinth.com/mod/sodium "Sodium Modrinth page"
+[Hydrogen]: https://modrinth.com/mod/hydrogen "Hydrogen Modrinth page"
 [canvas]: https://www.curseforge.com/minecraft/mc-mods/canvas-renderer "Canvas CurseForge page"
 [Cull Particles]: https://www.curseforge.com/minecraft/mc-mods/cull-particles-fabric "Cull Particles CurseForge page"
 [Dynamic FPS]: https://modrinth.com/mod/dynamic-fps "Dynamic FPS Modrinth page"
@@ -92,18 +91,6 @@ In the modern Minecraft era, with Fabric's community effort, modders have begun 
 [Lithium]: https://modrinth.com/mod/lithium "Lithium Modrinth page"
 [Phosphor]: https://modrinth.com/mod/phosphor "Phosphor Modrinth page"
 [Starlight]: https://github.com/Spottedleaf/Starlight "Starlight GitHub page"
-
-## No Dynamic FOV
-
-**As of 1.16.2 and above, this is now a vanilla feature under the accessibility settings. If you are playing in 1.16.2 or above, the mods for this feature are irrelevant.**
-
-Those are client-only mod that prevents Minecraft from changing the FOV in all situations.
-
-- [motioNO] - disables dynamic FOV.
-- [FovLock] - adds dynamic FOV lock button.
-
-[motioNO]: https://www.curseforge.com/minecraft/mc-mods/motiono "MotioNo CurseForge page"
-[FovLock]: https://github.com/ChloeDawn/FovLock "FovLock GitHub page"
 
 ## Fog
 
@@ -132,8 +119,6 @@ Those are client-only mod that prevents Minecraft from changing the FOV in all s
 
 The mods listed below are not part of the OptiFine alternatives directly but those are still nice to have.
 
-- [Hydrogen] - Reduces the memory usage of the game in more modded scenarios.
-  - Available for: 1.16 -> 1.17
 - [Krypton] - A mod to optimize the Minecraft networking stack
   - Available for: 1.16 -> 1.17
 - [LazyDFU] - Makes the initialization of DataFixerUpper "lazy". DataFixerUpper (or DFU for short) is the system used by Minecraft to convert old worlds to the current version you're running, in Vanilla it's initialized at startup and is slow (and eats a lot of resources). This mod delays the initialization of DFU by initializing only when needed, if you're playing only on multiplayer it'll never get initialized for example.
@@ -145,18 +130,11 @@ The mods listed below are not part of the OptiFine alternatives directly but tho
 - [Sodium Extra] - Adds features that should not be in Sodium.
   - Available for: 1.16 -> 1.17
 
-[Hydrogen]: https://modrinth.com/mod/hydrogen "Hydrogen Modrinth page"
 [Krypton]: https://modrinth.com/mod/krypton "Krypton Modrinth page"
 [LazyDFU]: https://modrinth.com/mod/lazydfu "LazyDFU Modrinth page"
 [DashLoader]: https://modrinth.com/mod/dashloader "DashLoader Modrinth page"
 [Overworld Two]: https://www.curseforge.com/minecraft/mc-mods/overworld-two "Overworld Two Curseforge Page"
 [Sodium Extra]: https://modrinth.com/mod/sodium-extra "Sodium Extra Modrinth page"
-
-# Missing
-
-- overlay textures
-- custom entity models (might come in Vanilla 1.18)
-- Fishingline and Lead: Custom widths and textures.
 
 # Compatibility
 
@@ -168,17 +146,5 @@ Some mods require the Fabric Renderer API to work, Canvas supports it, but Sodiu
   - Available for: 1.16 -> 1.17
 
 [Requires the Fabric Renderer API]: #compatibility
-
-# Need help?
-
-If you need help about Sodium, Lithium, Phosphor (any of CaffeineMC's mod to be short), [please check out CaffeineMC's discord server](https://jellysquid.me/discord).
-
-If you need help related to LambDynamicLights, LambdaBetterGrass, or if you don't want to post in the comments a suggestion you can check out [my own discord server](https://discord.gg/abEbzzv)
-
-# Other lists
-
- - [Useful Fabric server-side mods](https://github.com/comp500/fabric-serverside-mods/blob/main/README.md)
- - [The future of Optifabric and Recommended alternatives](https://gist.github.com/modmuss50/deff1658c4550ca8b16cb5d40ceaa468)
- - [Calloatti's list](https://gist.github.com/calloatti/6220c04e136d329298fd35066dfcc9b0)
 
 [Indium]: https://modrinth.com/mod/indium "Indium Modrinth's Page"
