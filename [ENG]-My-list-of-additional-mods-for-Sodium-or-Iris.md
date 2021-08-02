@@ -17,4 +17,4 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 ***
 
-[Indium](https://modrinth.com/mod/indium) - Be sure to install this library so that other mods do not conflict with Sodium.
+[Indium](https://modrinth.com/mod/indium) - Be sure to install this library so that other mods do not conflict with Sodium/Iris.
