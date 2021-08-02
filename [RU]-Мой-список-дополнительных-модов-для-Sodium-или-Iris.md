@@ -1,19 +1,19 @@
 Мой список дополнительных модов для Sodium/Iris, с которыми я сам лично играю:
 
-> Logical Zoom - Стандартное приближение, как в OptiFine.
+> [Logical Zoom](https://www.curseforge.com/minecraft/mc-mods/logical-zoom) - Стандартное приближение, как в OptiFine.
 
-> Cull Leaves - Воссоздание функции OptiFine "Умные Листья".
+> [Cull Leaves](https://modrinth.org/mod/cull-leaves) - Воссоздание функции OptiFine "Умные Листья".
 
-> Sodium Extra - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
+> [Sodium Extra](https://modrinth.org/mod/sodium-extra) - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
 
-> Fabrishot - Делайте скриншоты с высоким разрешением, как в OptiFine.
+> [Fabrishot](https://modrinth.org/mod/fabrishot) - Делайте скриншоты с высоким разрешением, как в OptiFine.
 
-> LambdaBetterGrass - Добавьте улучшенную траву и снег, как в OptiFine.
+> [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) - Добавьте улучшенную траву и снег, как в OptiFine.
 
-> LambDynamicLights - Добавьте динамическое освещение, как в OptiFine.
+> [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - Добавьте динамическое освещение, как в OptiFine.
 
-> Clear Skies - Удаляет полосу на горизонте ванильного Майнкрафта.
+> [Clear Skies](https://www.curseforge.com/minecraft/mc-mods/clear-skies) - Удаляет полосу на горизонте ванильного Майнкрафта.
 
 ***
 
-Indium - Обязательно установите эту библиотеку, чтобы другие моды не конфликтовали с Sodium/Iris.
+[Indium](https://modrinth.com/mod/indium) - Обязательно установите эту библиотеку, чтобы другие моды не конфликтовали с Sodium/Iris.
