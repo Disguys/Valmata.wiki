@@ -100,11 +100,11 @@ In the modern Minecraft era, with Fabric's community effort, modders have begun 
 
 ## Shaders
 
-- [Canvas Renderer][canvas] - A new rendering engine. Incompatible with Sodium.
-  - 1.16 (abandonned), 1.17 (active)
 - [Iris] - A new shaders mod for Minecraft intended to be compatible with existing ShadersMod/Optifine shaders. 
   Compatible with a custom modified version of Sodium.
   - Available for: 1.16. 1.17 is work in progress.
+- [Canvas Renderer][canvas] - A new rendering engine. Incompatible with Sodium.
+  - 1.16 (abandonned), 1.17 (active)
 
 [Iris]: https://modrinth.com/mod/iris "Iris Modrinth Page"
 
