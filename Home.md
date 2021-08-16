@@ -6,6 +6,8 @@
 
 > * [**My list of additional mods for Sodium/Iris**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-My-list-of-additional-mods-for-Sodium-or-Iris)
 
+> * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
+
 > * [**Alternative functions OptiFine on Fabric**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Alternative-functions-OptiFine-on-Fabric)
 
     RU: Добро пожаловать в Википедию - Valmata ModPack.
