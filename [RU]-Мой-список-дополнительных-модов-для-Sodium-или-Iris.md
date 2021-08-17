@@ -16,4 +16,4 @@
 
 ***
 
-[Indium](https://modrinth.com/mod/indium) - Обязательно установите эту библиотеку, чтобы другие моды не конфликтовали с Sodium/Iris.
+❗ [Indium](https://modrinth.com/mod/indium) - Библиотека, чтобы другие моды не конфликтовали с Sodium/Iris (установите обязательно!).
