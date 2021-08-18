@@ -2,11 +2,11 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 > [Logical Zoom](https://www.curseforge.com/minecraft/mc-mods/logical-zoom) - Standard zoom as in OptiFine.
 
-> [Cull Leaves](https://modrinth.org/mod/cull-leaves) - This is a recreation of the OptiFine feature "Smart Leaves".
+> [Cull Leaves](https://modrinth.com/mod/cull-leaves) - This is a recreation of the OptiFine feature "Smart Leaves".
 
-> [Sodium Extra](https://modrinth.org/mod/sodium-extra) - Features that shouldn't be in Sodium but, which are available in OptiFine. 
+> [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Features that shouldn't be in Sodium but, which are available in OptiFine. 
 
-> [Fabrishot](https://modrinth.org/mod/fabrishot) - Take high-resolution screenshots like in OptiFine.
+> [Fabrishot](https://modrinth.com/mod/fabrishot) - Take high-resolution screenshots like in OptiFine.
 
 > [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) - Add better grass and snow like in OptiFine.
 
