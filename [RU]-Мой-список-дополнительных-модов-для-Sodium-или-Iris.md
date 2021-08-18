@@ -2,11 +2,11 @@
 
 > [Logical Zoom](https://www.curseforge.com/minecraft/mc-mods/logical-zoom) - Стандартное приближение, как в OptiFine.
 
-> [Cull Leaves](https://modrinth.org/mod/cull-leaves) - Воссоздание функции OptiFine "Умные Листья".
+> [Cull Leaves](https://modrinth.com/mod/cull-leaves) - Воссоздание функции OptiFine "Умные Листья".
 
-> [Sodium Extra](https://modrinth.org/mod/sodium-extra) - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
+> [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
 
-> [Fabrishot](https://modrinth.org/mod/fabrishot) - Делайте скриншоты с высоким разрешением, как в OptiFine.
+> [Fabrishot](https://modrinth.com/mod/fabrishot) - Делайте скриншоты с высоким разрешением, как в OptiFine.
 
 > [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) - Добавьте улучшенную траву и снег, как в OptiFine.
 
