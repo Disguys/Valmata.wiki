@@ -12,7 +12,7 @@
 
 > [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - Добавьте динамическое освещение, как в OptiFine.
 
-> [ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm-fabric) + [Simple Connected Textures ResourcePack](https://www.curseforge.com/minecraft/texture-packs/simple-ct) - Добавите соединенные текстуры, как в OptiFine.
+> [ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm-fabric) + [Simple Connected Textures ResourcePack](https://www.curseforge.com/minecraft/texture-packs/simple-ct) - Добавьте соединенные текстуры, как в OptiFine.
 
 > [Clear Skies](https://www.curseforge.com/minecraft/mc-mods/clear-skies) - Удаляет полосу на горизонте ванильного Майнкрафта.
 
