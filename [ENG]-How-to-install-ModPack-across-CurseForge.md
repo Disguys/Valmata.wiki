@@ -11,4 +11,4 @@
 ![](https://cdn.discordapp.com/attachments/517734448008134686/879299558478344262/unknown.png)
 
 4. Install the modpack, then do not forget to install mods to optimize your Minecraft, they are all on the [CurseForge home page](https://www.curseforge.com/minecraft/modpacks/valmata).
-![](https://media.discordapp.net/attachments/517734448008134686/879300733223186472/unknown.png)
+![](https://media.discordapp.net/attachments/517734448008134686/879301595484020777/unknown.png)
