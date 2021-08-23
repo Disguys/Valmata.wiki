@@ -12,3 +12,6 @@
 
 4. Установите МодПак, после чего не забудьте установить какие-либо моды для оптимизации вашего майнкрафта, все они находятся на [главной странице CurseForge](https://www.curseforge.com/minecraft/modpacks/valmata).
 ![](https://media.discordapp.net/attachments/517734448008134686/879304104533450782/unknown.png)
+
+***
+По такому же принципу МодПак устанавливается через лаунчеры: [GDLauncher](https://gdevs.io)/[MultiMC](https://multimc.org) и т.д.
