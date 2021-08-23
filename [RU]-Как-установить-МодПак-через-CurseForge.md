@@ -10,5 +10,5 @@
 3. Нажмите на кнопку "Browse Modpacks", после чего введите в поиске "Valmata" и выберите нужную Вам Русификацию МодПака во вкладке "Versions".
 ![](https://cdn.discordapp.com/attachments/517734448008134686/879299558478344262/unknown.png)
 
-4. Установите МодПак, не забудьте установить какие-либо моды для оптимизации вашего майнкрафта, находятся на [главной странице CurseForge](https://www.curseforge.com/minecraft/modpacks/valmata).
+4. Установите МодПак, после чего не забудьте установить какие-либо моды для оптимизации вашего майнкрафта, все они находятся на [главной странице CurseForge](https://www.curseforge.com/minecraft/modpacks/valmata).
 ![](https://media.discordapp.net/attachments/517734448008134686/879304104533450782/unknown.png)
