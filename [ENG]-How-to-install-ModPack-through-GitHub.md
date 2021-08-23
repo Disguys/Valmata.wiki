@@ -15,4 +15,4 @@
 ![](https://media.discordapp.net/attachments/517734448008134686/879309766256648253/unknown.png?width=1305&height=676)
 
 ***
-Then do not forget to install mods to optimize your Minecraft, they are all on the [CurseForge home page](https://www.curseforge.com/minecraft/modpacks/valmata).
+Also do not forget to install mods to optimize your Minecraft, they are all on the [CurseForge home page](https://www.curseforge.com/minecraft/modpacks/valmata).
