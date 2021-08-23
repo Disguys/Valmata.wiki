@@ -1,4 +1,4 @@
-# Question about how to install ModPack across CurseForge?
+# Question about how to install ModPack through CurseForge?
 ### Follow the instructions below.
 
 1. [Install CurseForge Launcher](https://download.curseforge.com/).
