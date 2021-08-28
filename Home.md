@@ -13,7 +13,7 @@
 > * [**How to install ModPack through CurseForge**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-How-to-install-ModPack-through-CurseForge)
 
 > * [**How to install ModPack through GitHub**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-How-to-install-ModPack-through-GitHub)
-
+***
     RU: Добро пожаловать в Википедию - Valmata.
 
 > * [**Как сменить плащ в Главном Меню**](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BRU%5D-Смена-плащей-в-Главном-Меню)
