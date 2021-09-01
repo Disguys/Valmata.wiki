@@ -6,7 +6,7 @@
 
 > [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
 
-> [Better Sodium VSB](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - заменяет меню настроек Sodium на оригинальное и добавляет кнопку для перехода к настройкам Sodium.
+> [Sodium VSB](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - заменяет меню настроек Sodium на оригинальное и добавляет кнопку для перехода к настройкам Sodium.
 
 > [Fabrishot](https://modrinth.com/mod/fabrishot) - Делайте скриншоты с высоким разрешением, как в OptiFine.
 
