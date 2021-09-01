@@ -6,6 +6,8 @@
 
 > [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
 
+> [Better Sodium Video Settings Button](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - заменяет меню настроек Sodium на оригинальное и добавляет кнопку для перехода к настройкам Sodium.
+
 > [Fabrishot](https://modrinth.com/mod/fabrishot) - Делайте скриншоты с высоким разрешением, как в OptiFine.
 
 > [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) - Добавьте улучшенную траву и снег, как в OptiFine.
