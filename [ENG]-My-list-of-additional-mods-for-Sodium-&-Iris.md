@@ -6,7 +6,7 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 > [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Features that shouldn't be in Sodium but, which are available in OptiFine.
 
-> [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Replaces Sodium's Options Screen with intention of improving UX.
+> [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) - Replaces Sodium's Options Screen with intention of improving UX.
 
 > [Sodium VSB](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Replaces the settings menu with the original one and adds a button to the Sodium settings. 
 
