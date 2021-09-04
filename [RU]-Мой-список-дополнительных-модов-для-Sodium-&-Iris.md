@@ -6,7 +6,7 @@
 
 > [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
 
-> [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Заменяет экран настроек Sodium с намерением улучшить UX
+> [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Заменяет экран настроек Sodium с намерением улучшить UX.
 
 > [Sodium VSB](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Заменяет меню настроек на оригинальное и добавляет кнопку для перехода к настройкам Sodium.
 
