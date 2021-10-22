@@ -4,6 +4,8 @@ List of possible desired mods that you would like to install:
 
 > [Inventory HUD+](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge) - Shows your inventory during the game and not only.
 
+> [Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d) - Replaces the flat second layer of skins with a version with 3D modeling.
+
 ***
 
 Mods will be added gradually.
