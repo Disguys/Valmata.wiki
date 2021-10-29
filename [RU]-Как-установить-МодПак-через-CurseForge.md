@@ -1,7 +1,7 @@
 # У Вас возник вопрос о том, как установить МодПак через лаунчер CurseForge?
 ### Следуйте инструкции ниже.
 
-1. [Установите CurseForge лаунчер](https://download.curseforge.com/).
+1. [Установите CurseForge лаунчер](https://download.curseforge.com/) [(Рекомендую использовать GDLauncher)](https://gdevs.io/).
 ![](https://media.discordapp.net/attachments/517734448008134686/879298644078121010/unknown.png?width=1440&height=666)
 
 2. Откройте CurseForge лаунчер и выберите игру Minecraft.
