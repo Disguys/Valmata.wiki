@@ -1,7 +1,7 @@
 # Question about how to install ModPack through CurseForge?
 ### Follow the instructions below.
 
-1. [Install CurseForge Launcher](https://download.curseforge.com/) ([Recommend use GDLauncher)](https://gdevs.io/)).
+1. [Install CurseForge Launcher](https://download.curseforge.com/) ([Recommend use GDLauncher](https://gdevs.io/)).
 ![](https://media.discordapp.net/attachments/517734448008134686/879298644078121010/unknown.png?width=1440&height=666)
 
 2. Open the CurseForge Launcher and then select Minecraft.
