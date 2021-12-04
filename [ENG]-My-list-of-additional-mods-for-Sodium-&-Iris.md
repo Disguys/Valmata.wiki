@@ -20,6 +20,9 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 > [Clear Skies](https://www.curseforge.com/minecraft/mc-mods/clear-skies) - Removes the banding at the horizon of Vanilla Minecraft.
 
+> [CEM](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem) - Add support for custom entity models just like OptiFine does.
+
+> [CIT Resewn](https://modrinth.com/mod/cit-resewn) - Add support for custom textures just like OptiFine does.
 
 ***
 
