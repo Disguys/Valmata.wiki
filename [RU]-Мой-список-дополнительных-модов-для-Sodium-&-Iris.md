@@ -22,7 +22,7 @@
 
 > [CEM](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem) - Добавляет поддержку пользовательских моделей энтити точно также, как это делает OptiFine.
 
-> [CIT Resewn](https://modrinth.com/mod/cit-resewn) - Добавляет поддержку пользовательских текстурх точно также, как это делает OptiFine.
+> [CIT Resewn](https://modrinth.com/mod/cit-resewn) - Добавляет поддержку пользовательских текстур точно также, как это делает OptiFine.
 
 ***
 
