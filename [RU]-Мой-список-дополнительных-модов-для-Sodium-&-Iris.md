@@ -20,6 +20,10 @@
 
 > [Clear Skies](https://www.curseforge.com/minecraft/mc-mods/clear-skies) - Удаляет полосу на горизонте ванильного Майнкрафта.
 
+> [Custom Entity Models](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem) - Добавляет поддержку пользовательских моделей энтити точно также, как это делает OptiFine.
+
+> [CIT Resewn](https://modrinth.com/mod/cit-resewn) - Добавляет поддержку пользовательских текстурх точно также, как это делает OptiFine.
+
 ***
 
 ❗ [Indium](https://modrinth.com/mod/indium) - Библиотека, чтобы другие моды не конфликтовали с Sodium/Iris (установите обязательно).
