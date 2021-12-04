@@ -4,7 +4,7 @@ Cписок возможно желаемых модов, которые Вы х
 
 > [Inventory HUD+](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge) - Показывает ваш инвентарь во время игры и не только.
 
-> [Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d) - Заменяет плоский второй слой скинов версией с 3D-моделированием (Вызывает ошибку с Emotecraft).
+> [Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d) - Заменяет плоский второй слой скинов версией с 3D-моделированием (Ошибка с Emotecraft).
  
 ***
 
