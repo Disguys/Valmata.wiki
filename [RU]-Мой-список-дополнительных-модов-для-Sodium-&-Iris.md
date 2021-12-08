@@ -8,7 +8,7 @@
 
 > [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) - Заменяет экран настроек Sodium с намерением улучшить UX.
 
-> [Sodium VSB](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Заменяет меню настроек на оригинальное и добавляет кнопку для перехода к настройкам Sodium.
+> [Sodium VSB](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Заменяет меню настроек на оригинальное и добавляет кнопку для перехода к настройкам Sodium (Альтернатива Reese's Sodium Options).
 
 > [Fabrishot](https://modrinth.com/mod/fabrishot) - Делайте скриншоты с высоким разрешением, как в OptiFine.
 
