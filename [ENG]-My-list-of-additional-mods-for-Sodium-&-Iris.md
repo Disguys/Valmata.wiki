@@ -8,7 +8,7 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 > [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) - Replaces Sodium's Options Screen with intention of improving UX.
 
-> [Sodium VSB](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Replaces the settings menu with the original one and adds a button to the Sodium settings (Alternative Reese's Sodium Options). 
+> [Better Sodium Video Settings Button](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Replaces the settings menu with the original one and adds a button to the Sodium settings (Alternative Reese's Sodium Options). 
 
 > [Fabrishot](https://modrinth.com/mod/fabrishot) - Take high-resolution screenshots like in OptiFine.
 
