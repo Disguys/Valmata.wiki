@@ -14,7 +14,7 @@
 
 > [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - Добавьте динамическое освещение, как в OptiFine.
 
-> [Continuity](https://modrinth.com/mod/Continuity) - Добавьте соединенные текстуры, как в OptiFine.
+> [Continuity](https://modrinth.com/mod/continuity) - Добавьте соединенные текстуры, как в OptiFine.
 
 > [Clear Skies](https://modrinth.com/mod/clear-skies) - Удаляет полосу на горизонте ванильного Майнкрафта.
 
