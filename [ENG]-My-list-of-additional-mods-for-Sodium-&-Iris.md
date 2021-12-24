@@ -16,7 +16,7 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 > [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - Add dynamic lighting as in OptiFine.
 
-> [ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm-fabric) + [Simple Connected Textures ResourcePack](https://www.curseforge.com/minecraft/texture-packs/simple-ct) - Add connected textures like in optifine
+> [Continuity](https://modrinth.com/mod/Continuity) - Add connected textures like in optifine
 
 > [Clear Skies](https://www.curseforge.com/minecraft/mc-mods/clear-skies) - Removes the banding at the horizon of Vanilla Minecraft.
 
