@@ -6,9 +6,7 @@
 
 > [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
 
-> [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) - Заменяет экран настроек Sodium с намерением улучшить UX.
-
-> [Better Sodium Video Settings Button](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Заменяет меню настроек на оригинальное и добавляет кнопку для перехода к настройкам Sodium (Альтернатива Reese's Sodium Options).
+> [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) - Заменяет экран настроек Sodium с намерением улучшить UX.
 
 > [Fabrishot](https://modrinth.com/mod/fabrishot) - Делайте скриншоты с высоким разрешением, как в OptiFine.
 
@@ -16,11 +14,11 @@
 
 > [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - Добавьте динамическое освещение, как в OptiFine.
 
-> [ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm-fabric) + [Simple Connected Textures РесурсПак](https://www.curseforge.com/minecraft/texture-packs/simple-ct) - Добавьте соединенные текстуры, как в OptiFine.
+> [Continuity](https://modrinth.com/mod/Continuity) - Добавьте соединенные текстуры, как в OptiFine.
 
-> [Clear Skies](https://www.curseforge.com/minecraft/mc-mods/clear-skies) - Удаляет полосу на горизонте ванильного Майнкрафта.
+> [Clear Skies](https://modrinth.com/mod/clear-skies) - Удаляет полосу на горизонте ванильного Майнкрафта.
 
-> [CEM](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem) - Добавляет поддержку пользовательских моделей энтити точно также, как это делает OptiFine.
+> [CEM](https://modrinth.com/mod/cem) - Добавляет поддержку пользовательских моделей энтити точно также, как это делает OptiFine.
 
 > [CIT Resewn](https://modrinth.com/mod/cit-resewn) - Добавляет поддержку пользовательских текстур точно также, как это делает OptiFine.
 
