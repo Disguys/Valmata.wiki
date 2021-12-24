@@ -6,9 +6,7 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 > [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Features that shouldn't be in Sodium but, which are available in OptiFine.
 
-> [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) - Replaces Sodium's Options Screen with intention of improving UX.
-
-> [Better Sodium Video Settings Button](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button) - Replaces the settings menu with the original one and adds a button to the Sodium settings (Alternative Reese's Sodium Options). 
+> [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) - Replaces Sodium's Options Screen with intention of improving UX.
 
 > [Fabrishot](https://modrinth.com/mod/fabrishot) - Take high-resolution screenshots like in OptiFine.
 
@@ -16,11 +14,11 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 > [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - Add dynamic lighting as in OptiFine.
 
-> [Continuity](https://modrinth.com/mod/Continuity) - Add connected textures like in OptiFine.
+> [Continuity](https://modrinth.com/mod/continuity) - Add connected textures like in OptiFine.
 
-> [Clear Skies](https://www.curseforge.com/minecraft/mc-mods/clear-skies) - Removes the banding at the horizon of Vanilla Minecraft.
+> [Clear Skies](https://modrinth.com/mod/clear-skies) - Removes the banding at the horizon of Vanilla Minecraft.
 
-> [CEM](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem) - Add support for custom entity models just like OptiFine does.
+> [CEM](https://modrinth.com/mod/cem) - Add support for custom entity models just like OptiFine does.
 
 > [CIT Resewn](https://modrinth.com/mod/cit-resewn) - Add support for custom textures just like OptiFine does.
 
