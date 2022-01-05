@@ -1,7 +1,7 @@
 У Вас возник вопрос о том, как установить МодПак через GitHub?
 ### Следуйте инструкции ниже.
 
-1. [Установите архивный файл нужной вам версии, а также Русификации](https://github.com/Disguys/Valmata/releases).
+1. [Скачайте архивный файл нужной вам версии, а также Русификации](https://github.com/Disguys/Valmata/releases).
 ![](https://cdn.discordapp.com/attachments/517734448008134686/879307370902224946/unknown.png)
 
 2. Нажмите "Win+R", затем напишите %appdata% и откройте папку .minecraft.
