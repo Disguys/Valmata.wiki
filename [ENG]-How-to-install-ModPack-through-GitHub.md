@@ -1,7 +1,7 @@
 # Question about how to install ModPack through GitHub?
 ### Follow the instructions below.
 
-1. [Install the archive file of the version you need, as well as the Russification](https://github.com/Disguys/Valmata/releases).
+1. [Download archive file of the version you need, as well as the Russification](https://github.com/Disguys/Valmata/releases).
 ![](https://cdn.discordapp.com/attachments/517734448008134686/879307370902224946/unknown.png)
 
 2. Click "Win+R", then write %appdata% and open the folder .minecraft.
