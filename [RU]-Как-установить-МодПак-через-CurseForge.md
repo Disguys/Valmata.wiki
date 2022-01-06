@@ -14,4 +14,4 @@
 ![](https://media.discordapp.net/attachments/517734448008134686/879304104533450782/unknown.png)
 
 ***
-По такому же принципу МодПак устанавливается через лаунчеры: [GDLauncher](https://gdevs.io)/[MultiMC](https://multimc.org) и т.д.
+По такому же принципу МодПак устанавливается через [GDLauncher](https://gdevs.io) и т.д.
