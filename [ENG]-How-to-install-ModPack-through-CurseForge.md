@@ -14,4 +14,4 @@
 ![](https://media.discordapp.net/attachments/517734448008134686/879301595484020777/unknown.png)
 
 ***
-According to the same principle, the modpack is installed through the launchers: [GDLauncher](https://gdevs.io)/[MultiMC](https://multimc.org) etc.
+According to the same principle, the modpack is installed through [GDLauncher](https://gdevs.io) etc.
