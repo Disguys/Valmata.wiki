@@ -2,8 +2,6 @@
 
 > [Logical Zoom](https://www.curseforge.com/minecraft/mc-mods/logical-zoom) - Стандартное приближение, как в OptiFine.
 
-> [Cull Leaves](https://modrinth.com/mod/cull-leaves) - Воссоздание функции OptiFine "Умные Листья".
-
 > [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Функции, которые не должны быть в Sodium, но которые доступны в OptiFine.
 
 > [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) - Заменяет экран настроек Sodium с намерением улучшить UX.
