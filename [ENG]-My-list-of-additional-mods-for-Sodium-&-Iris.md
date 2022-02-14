@@ -2,8 +2,6 @@ My list of additional mods for Sodium/Iris that I personally play with:
 
 > [Logical Zoom](https://www.curseforge.com/minecraft/mc-mods/logical-zoom) - Standard zoom as in OptiFine.
 
-> [Cull Leaves](https://modrinth.com/mod/cull-leaves) - This is a recreation of the OptiFine feature "Smart Leaves".
-
 > [Sodium Extra](https://modrinth.com/mod/sodium-extra) - Features that shouldn't be in Sodium but, which are available in OptiFine.
 
 > [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) - Replaces Sodium's Options Screen with intention of improving UX.
