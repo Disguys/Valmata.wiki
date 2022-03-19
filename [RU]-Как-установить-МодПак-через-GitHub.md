@@ -14,5 +14,5 @@
 5. Не забудьте установить какие-либо моды для оптимизации вашего Майнкрафта, все они находятся на [главной странице CurseForge](https://www.curseforge.com/minecraft/modpacks/valmata).
 ![](https://media.discordapp.net/attachments/517734448008134686/879304104533450782/unknown.png)
 
-4. [Установите и запустите Fabric 1.17.1](https://fabricmc.net/use).
+4. [Установите и запустите Fabric 1.17.1/1.18.x](https://fabricmc.net/use).
 ![](https://media.discordapp.net/attachments/517734448008134686/879309766256648253/unknown.png?width=1305&height=676)
