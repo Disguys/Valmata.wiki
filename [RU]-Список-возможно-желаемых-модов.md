@@ -6,7 +6,7 @@ Cписок возможно желаемых модов, которые Вы х
 
 > [Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d) - Заменяет плоский второй слой скинов версией с 3D-моделированием (Ошибка с EmoteCraft).
  
-> [LambdaControls](https://modrinth.com/mod/lambdacontrols) - Добавляет поддержку геймпада в игру (Несовместим с OptiFabric).
+> [LambdaControls](https://modrinth.com/mod/lambdacontrols) - Добавляет поддержку геймпада в игру.
 
 ***
 
