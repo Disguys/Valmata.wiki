@@ -1,4 +1,4 @@
-| Особенности/Лаунчеры | [GDLauncher](https://gdevs.io/#downloadContainer) | [PolyMC](https://polymc.org/download) | [CurseForge](https://download.curseforge.com) | [ATLauncher](https://atlauncher.com/downloads) | [MultiMC](https://multimc.org) | [Minecraft.net](https://www.minecraft.net/download) |
+| Особенности | [GDLauncher](https://gdevs.io/#downloadContainer) | [PolyMC](https://polymc.org/download) | [CurseForge](https://download.curseforge.com) | [ATLauncher](https://atlauncher.com/downloads) | [MultiMC](https://multimc.org) | [Minecraft.net](https://www.minecraft.net/download) |
 |---|---|---|---|---|---|---|
 | Скачать модпак | ⬇️ Туториал | ⬇️ Туториал | ⬇️ Туториал | ⬇️ Туториал | ⬇️ Туториал | ⬇️ Туториал |
 | Рекомендуется для | Большинства людей | Большинства людей | Большинства людей | Продвинутых пользователей | Продвинутых пользователей | Продвинутых пользователей |
