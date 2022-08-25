@@ -14,5 +14,4 @@
 6. Select a site «`Modrinth`», since CurseForge is not recommended for this launcher.
 7. Enter in the search «`Valmata`», after which select the version of the modpack that suits you and install her.
  
-![image](https://user-images.githubusercontent.com/60795989/186663794-1c26dc76-f9f1-42fd-9368-bf3b86e9f9e8.png)
-
+![image](https://user-images.githubusercontent.com/60795989/186665282-c190505e-ec08-45ce-8b43-47b0311b6e87.png)
