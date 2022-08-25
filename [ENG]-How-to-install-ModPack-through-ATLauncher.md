@@ -14,6 +14,6 @@
 
 7. Select the version of the modpack that suits you, after which install it.
 
-![image](https://user-images.githubusercontent.com/60795989/186644182-cba66166-bf72-4297-85f4-c4cb0dd27c6a.png)
+![image](https://user-images.githubusercontent.com/60795989/186723690-64b223da-748d-4cf4-ae0b-b30867fb64fb.png)
 
 8. Go to the category «`Instances`», after which install the modpack.
