@@ -6,14 +6,14 @@
 ![image](https://user-images.githubusercontent.com/60795989/186449021-8ac17451-a838-4e6f-a3a3-b70ffbcf2255.png)
 
 
-3. Слева снизу нажмите на значок "+".
+3. Слева снизу нажмите на «+».
 
 ![image](https://user-images.githubusercontent.com/60795989/186449803-9b452e1a-fbbc-43ad-a3c0-a3181b04f80f.png)
 
 
 5. Выберите сайт CurseForge.
-6. Впишите в поиске "Valmata".
-7. Нажмите "Explore / Versions".
+6. Впишите в поиске «Valmata».
+7. Нажмите «Explore / Versions».
 
 ![image](https://user-images.githubusercontent.com/60795989/186451259-94647dd6-a3eb-45df-8c1d-6bea850dc505.png)
 
