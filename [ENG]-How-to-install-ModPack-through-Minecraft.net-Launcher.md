@@ -1,4 +1,4 @@
-## Do you rose a question - how to install a modpack through Minecraft.net launcher?
+## Do you rose a question - how to install a modpack through Minecraft.net Launcher?
 ### Follow the instructions below.
 1. [Download the archive file of the version you need, as well as the Russifications on GitHub Releases](https://github.com/Disguys/Valmata/releases).
 
