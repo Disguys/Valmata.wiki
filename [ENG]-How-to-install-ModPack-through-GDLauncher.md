@@ -15,7 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/60795989/186451259-94647dd6-a3eb-45df-8c1d-6bea850dc505.png)
 
-8. Select the version of the modpack that suits you, after witch then install her.
+8. Select the version of the modpack that suits you, after which then install her.
 
 ![image](https://user-images.githubusercontent.com/60795989/186721003-0e07dfb6-e82f-4c3d-971f-0f7824c72c93.png)
 
