@@ -1,6 +1,6 @@
 # Valmata ModPack Wiki
 
-    ENG: Welcome to Wiki - Valmata.
+    ENG: Welcome to Wiki - Valmata. (Wiki recycling)
 
 > * [**How do I change cape in the Main Menu**](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BENG%5D-Сhange-capes-in-Main-Menu)
 
@@ -10,7 +10,7 @@
 
 > * [**How to install ModPack through GitHub**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-How-to-install-ModPack-through-GitHub)
 ***
-    RU: Добро пожаловать в Википедию - Valmata.
+    RU: Добро пожаловать в Википедию - Valmata. (Переработка вики)
 
 > * [**Как сменить плащ в Главном Меню**](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BRU%5D-Смена-плащей-в-Главном-Меню)
 
