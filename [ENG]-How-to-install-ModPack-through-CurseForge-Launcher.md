@@ -7,6 +7,6 @@
 
 3. Enter in the search «`Valmata`».
 4. Go to the tab «`Versions`».
-5. Select the version of the modpack that suits you, after witch then install her.
+5. Select the version of the modpack that suits you, after which then install her.
 
 ![image](https://user-images.githubusercontent.com/60795989/186636245-7d650dee-eaf9-42a9-98a5-991654f32896.png)
