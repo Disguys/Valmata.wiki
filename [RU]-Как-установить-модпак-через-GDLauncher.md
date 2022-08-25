@@ -5,11 +5,9 @@
 
 ![image](https://user-images.githubusercontent.com/60795989/186449021-8ac17451-a838-4e6f-a3a3-b70ffbcf2255.png)
 
-
 3. Слева снизу нажмите на «+».
 
 ![image](https://user-images.githubusercontent.com/60795989/186449803-9b452e1a-fbbc-43ad-a3c0-a3181b04f80f.png)
-
 
 5. Выберите сайт «`CurseForge`».
 6. Впишите в поиске «`Valmata`».
@@ -20,7 +18,6 @@
 8. Выберите подходящую для вас версию модпака, после чего установите её.
 
 ![image](https://user-images.githubusercontent.com/60795989/186452829-4bf56880-300b-44da-a6a9-cea771bde172.png)
-
 
 9. Некоторые разработчики не хотят показывать свои моды в сторонних лаунчерах, чтобы они докачались вам нужно нажать «`Confirm`».
 
