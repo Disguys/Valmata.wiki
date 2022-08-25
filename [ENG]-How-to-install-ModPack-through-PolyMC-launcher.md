@@ -1,4 +1,4 @@
-## Do you rose a question - how to install a modpack through launcher PolyMC?
+## Do you rose a question - how to install a modpack through PolyMC launcher?
 ### Follow the instructions below.
 1. [Install PolyMC launcher](https://polymc.org/download), after which run it.
 2. On the top right, open the tab «`Profiles`», after which go to in «`Manage Accounts`».
