@@ -20,7 +20,7 @@ Do you rose a question - how to install a modpack through launcher MultiMC?
 
 **Default, the latest version is always downloaded, even if you have selected a different version of the modpack.**
 
-**In this case, you can download the version of the modpack suitable for you on the website [Modrinth](https://modrinth.com/modpack/valmata/versions), after which import the modpack from the archive in the MultiMC launcher**
+**In this case, you can download the version of the modpack suitable for you on the website [Modrinth](https://modrinth.com/modpack/valmata/versions), after which import the modpack from the archive in the MultiMC launcher.**
 
 ![image](https://user-images.githubusercontent.com/60795989/186669264-f5b0334d-c16a-4872-a3ed-7778ead31640.png)
 
