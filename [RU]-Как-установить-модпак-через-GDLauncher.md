@@ -17,7 +17,7 @@
 
 ![image](https://user-images.githubusercontent.com/60795989/186451259-94647dd6-a3eb-45df-8c1d-6bea850dc505.png)
 
-8. Выберите нужную для вас версию модпака, после чего установите.
+8. Выберите подходящую для вас версию модпака, после чего установите её.
 
 ![image](https://user-images.githubusercontent.com/60795989/186452829-4bf56880-300b-44da-a6a9-cea771bde172.png)
 
