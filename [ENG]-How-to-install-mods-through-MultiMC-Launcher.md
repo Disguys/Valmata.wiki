@@ -1,0 +1,12 @@
+### MultiMC Launcher does not support automatic downloading of mods.
+### Mods are downloaded manually via the website [Modrinth](https://modrinth.com/mods) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods).
+### Follow the instructions below.
+
+1. Click RMB by instance.
+2. Select «`View mods`».
+
+![image](https://user-images.githubusercontent.com/60795989/186957601-91adf0d1-4ca2-4a82-b104-6dc43d6f19eb.png)
+
+3. Select «`Add`».
+
+![image](https://user-images.githubusercontent.com/60795989/186957798-e1cb37d6-2520-4c7c-8027-85987c043ce3.png)
