@@ -1,12 +1,12 @@
 ## Do you rose a question - how to install a modpack through ATLauncher?
 ### Follow the instructions below.
 1. [Install ATLauncher](https://atlauncher.com/downloads), after which run it.
-2. Go to the category «`Accounts`».
+2. Go to «`Accounts`».
 3. Login to your account using Mojang or Microsoft.
 
 ![image](https://user-images.githubusercontent.com/60795989/186641123-aab49d9a-b7de-493b-91e6-6e5fd4e9b5b1.png)
 
-4. Go to the category «`Packs`».
+4. Go to «`Packs`».
 5. Select a site «`Modrinth`», since CurseForge is not recommended for this launcher.
 6. Enter in the search «`Valmata`», after which click «New Instance».
 
@@ -16,4 +16,4 @@
 
 ![image](https://user-images.githubusercontent.com/60795989/186723690-64b223da-748d-4cf4-ae0b-b30867fb64fb.png)
 
-8. Go to the category «`Instances`», after which install the modpack.
+8. Go to «`Instances`», after which install the modpack.
