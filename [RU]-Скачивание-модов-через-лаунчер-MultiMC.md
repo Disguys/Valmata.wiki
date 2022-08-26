@@ -7,6 +7,6 @@
 
 ![image](https://user-images.githubusercontent.com/60795989/186907189-70e84d3c-c0f7-49ac-b5db-6bfb1d74e726.png)
 
-3. Выберите «`Скачать моды`».
+3. Выберите «`Добавить`».
 
 ![image](https://user-images.githubusercontent.com/60795989/186907681-17641eaf-c8b3-4e9c-afef-749228fb3890.png)
