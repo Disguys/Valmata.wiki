@@ -5,7 +5,7 @@
 
 ![image](https://user-images.githubusercontent.com/60795989/186449021-8ac17451-a838-4e6f-a3a3-b70ffbcf2255.png)
 
-3. Слева снизу нажмите на «+».
+3. Слева снизу нажмите на «`➕`».
 
 ![image](https://user-images.githubusercontent.com/60795989/186449803-9b452e1a-fbbc-43ad-a3c0-a3181b04f80f.png)
 
