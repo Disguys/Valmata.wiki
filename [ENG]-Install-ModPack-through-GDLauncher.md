@@ -1,4 +1,3 @@
-## Do you rose a question - how to install a modpack through GDLauncher?
 ### Follow the instructions below.
 1. [Install GDLauncher](https://gdevs.io/#downloadContainer), after which run it.
 2. Login to your account using Mojang or Microsoft.
