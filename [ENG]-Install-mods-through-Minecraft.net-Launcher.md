@@ -1,4 +1,4 @@
-### Launcher Minecraft.net does not support automatic download of mods.
+### ⚠️ Launcher Minecraft.net does not support automatic download of mods.
 ### Mods are downloaded manually via the website [Modrinth](https://modrinth.com/mods) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods).
 ### Follow the instructions below.
 1. Use the keyboard shortcut «`Win+R`». 
