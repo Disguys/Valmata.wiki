@@ -1,4 +1,3 @@
-## Do you rose a question - how to install a modpack through ATLauncher?
 ### Follow the instructions below.
 1. [Install ATLauncher](https://atlauncher.com/downloads), after which run it.
 2. Go to «`Accounts`».
