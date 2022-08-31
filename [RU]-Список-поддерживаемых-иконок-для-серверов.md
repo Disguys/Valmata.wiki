@@ -1,4 +1,3 @@
-### Данный список еще не дописан.
 | Название сервера | IP Сервера | Иконка сервера |
 |---|---|---|
 | <p align="center">[Valmata Studio](https://discord.com/invite/az4WxZSeDU) | <p align="center">studio.valmata.ru | <p align="center">![](https://s.namemc.com/i/bea64b7d8e1c927b.png) |
@@ -21,10 +20,30 @@
 | <p align="center">[JUSTGROUND](https://vk.com/justgroundmc) | <p align="center">play.justground.ru | <p align="center">![](https://s.namemc.com/i/95d7490985db9edb.png) |
 | <p align="center">[POLITMINE](https://politmine.ru) | <p align="center">politmine.ru / mc.politmine.ru | <p align="center">![](https://s.namemc.com/i/aedc2f6ec3d3336f.png) |
 | <p align="center">[SPWorlds](https://spworlds.ru) | <p align="center">play.spworlds.ru | <p align="center">![](https://s.namemc.com/i/9c170b9000a65fe9.png) |
-| <p align="center">[Zalupa.Online](https://spworlds.ru) | <p align="center">zalupa.online | <p align="center">![](https://s.namemc.com/i/38ab33788ffc2be6.png) |
+| <p align="center">[Zalupa.Online](https://zalupa.online) | <p align="center">zalupa.online | <p align="center">![](https://s.namemc.com/i/38ab33788ffc2be6.png) |
 | <p align="center">[MineLite](https://vk.com/minelitepublic) | <p align="center">minelite.ga | <p align="center">![](https://s.namemc.com/i/d50e7dbf2ab873a4.png) |
-| <p align="center">[Camel](https://vk.com/camelserver) | <p align="center">mc.camel.su | <p align="center">![](https://s.namemc.com/i/e0d48c216f5926b7.png) |
+| <p align="center">[Camel](https://camel.su) | <p align="center">mc.camel.su | <p align="center">![](https://s.namemc.com/i/e0d48c216f5926b7.png) |
 | <p align="center">[JellyCraft](https://vk.com/jellycraft_mc) | <p align="center">mc.camel.su | <p align="center">![](https://i.imgur.com/kC3SJbb.png) |
 | <p align="center">[Edenor](https://vk.com/edenorrp) | <p align="center">mc.edenor.ru | <p align="center">![](https://s.namemc.com/i/508790ecc3d308ef.png) |
 | <p align="center">[HypeCloud](https://vk.com/hype_cloud) | <p align="center">hypecloud.ru / play.hypecloud.ru | <p align="center">![](https://s.namemc.com/i/adad338e991305f4.png) |
 | <p align="center">[Aperture](https://vk.com/aperturesmp) | <p align="center">3s.aperture.su | <p align="center">![](https://s.namemc.com/i/b20d23a0a4d99295.png) |
+| <p align="center">[LastCraft](https://last-craft.net) | <p align="center">play.last-craft.net | <p align="center">![](https://s.namemc.com/i/27a70f31d7db2d7e.png) |
+| <p align="center">[ProstoCraft](https://prostocraft.ru) | <p align="center">mc.prostocraft.ru | <p align="center">![](https://s.namemc.com/i/dd916856247008e9.png) |
+| <p align="center">[DiamondWorld](https://diamondworld.pro) | <p align="center">mc.diamondworld.pro | <p align="center">![](https://s.namemc.com/i/a183b748cfea878b.png) |
+| <p align="center">[СП5](https://spworlds.ru) | <p align="center">54.38.134.222 | <p align="center">![](https://i.imgur.com/ItOXdt2.png) |
+| <p align="center">[Cytooxien](https://www.cytooxien.de) | <p align="center">cytooxien.de | <p align="center">![](https://s.namemc.com/i/dea4a151468b1d13.png) |
+| <p align="center">[Сервер Евгехи](https://discord.gg/sqWNpU6ZNg) | <p align="center">play.evgexa.ru / hub.evgexa.ru | <p align="center">![](https://i.imgur.com/cHwCrrA.png) |
+| <p align="center">[Organica UHC](https://vk.com/organicas) | <p align="center">uhc-organica.ru | <p align="center">![](https://i.imgur.com/MqPzJmQ.png) |
+| <p align="center">[GommeHD](https://www.gommehd.net) | <p align="center">gommehd.net / play.gommehd.net | <p align="center">![](https://s.namemc.com/i/9bb2f6a71190f936.png) |
+| <p align="center">[WynnCraft](https://wynncraft.com) | <p align="center">play.wynncraft.com | <p align="center">![](https://s.namemc.com/i/444516e38bc143a2.png) |
+| <p align="center">[Minehut](https://minehut.com) | <p align="center">mc.minehut.com | <p align="center">![](https://s.namemc.com/i/f3f97c0c2b3f838e.png) |
+| <p align="center">[Origin Realms](https://originrealms.com) | <p align="center">play.originrealms.com | <p align="center">![](https://s.namemc.com/i/8ce2373f775b949e.png) |
+| <p align="center">[SlimeDeck](https://discord.com/invite/fWzQXRnr) | <p align="center">slimedeck.fun | <p align="center">![](https://s.namemc.com/i/3a6fcbd0acdf9a55.png) |
+| <p align="center">[MineChill](https://discord.com/invite/Zme6tNhsE2) | <p align="center">mcistbs.20tps.ru | <p align="center">![](https://s.namemc.com/i/3aa8246eaf7eab03.png) |
+| <p align="center">[FIGHTS UHC](https://fights.su) | <p align="center">uhc.fights.su / play.fights.su | <p align="center">![](https://s.namemc.com/i/4b8067b6a68fcbb3.png) |
+| <p align="center">[Vanilla-Trust](https://discord.gg/wf5FDHV3bJ) | <p align="center">play.vanilla-trust.xyz | <p align="center">![](https://s.namemc.com/i/2e9f0cd9101af08d.png) |
+| <p align="center">[Vanilla Plus](https://www.vanillaplus.net) | <p align="center">play.vanillaplus.net | <p align="center">![](https://s.namemc.com/i/8be8ff7b54b857da.png) |
+| <p align="center">[MainSMP](https://t.me/mainsmp) | <p align="center">play.minecraftmain.ru | <p align="center">![](https://s.namemc.com/i/ac9264c073416f17.png) |
+| <p align="center">[SubLand RP](https://discord.com/invite/NphbYdb) | <p align="center">54.36.127.228:20022 / play.subland.fun | <p align="center">![](https://s.namemc.com/i/23e9924a801961d0.png) |
+| <p align="center">[Бискас](https://vk.com/ttwicsur) | <p align="center">play.biskas.ru / biskas.online | <p align="center">![](https://s.namemc.com/i/e0536cf117de7756.png) |
+| <p align="center">[MST Network](https://mstnw.net) | <p align="center">mc.mstnw.net | <p align="center">![](https://s.namemc.com/i/c80ad07cff574e2b.png) |
