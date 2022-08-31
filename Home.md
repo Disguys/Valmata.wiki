@@ -1,6 +1,5 @@
 # ![](https://user-images.githubusercontent.com/60795989/187765849-9c2dce20-33b0-4682-aa32-b229ac797226.png)
     ENG: Welcome to Wiki - Valmata. (Wiki recycling)
-## PolyMC
 > * [**How do I change cape in the Main Menu**](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BENG%5D-Сhange-capes-in-Main-Menu)
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
