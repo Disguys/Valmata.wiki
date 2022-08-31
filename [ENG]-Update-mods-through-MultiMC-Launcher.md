@@ -1,4 +1,4 @@
-### MultiMC Launcher does not support automatic updating of mods.
+### ⚠️ MultiMC Launcher does not support automatic updating of mods.
 ### Mods are downloaded manually via the website [Modrinth](https://modrinth.com/mods) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods).
 ### Follow the instructions below.
 
