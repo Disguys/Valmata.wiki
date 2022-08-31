@@ -1,4 +1,9 @@
 # ![](https://user-images.githubusercontent.com/60795989/187765849-9c2dce20-33b0-4682-aa32-b229ac797226.png)
+<img src="https://i.imgur.com/rV3O601.png" width="500">
+
+<details>
+  <summary>English</summary>
+
     ENG: Welcome to Wiki - Valmata. (Wiki recycling)
 > * [**How do I change cape in the Main Menu**](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BENG%5D-Сhange-capes-in-Main-Menu)
 
@@ -7,7 +12,11 @@
 > * [**How to install ModPack through CurseForge**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-How-to-install-ModPack-through-CurseForge)
 
 > * [**How to install ModPack through GitHub**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-How-to-install-ModPack-through-GitHub)
-***
+</details>
+
+<details>
+  <summary>Русский</summary>
+
     RU: Добро пожаловать в Википедию - Valmata. (Переработка вики)
 > * [**Сравнение лаунчеров**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80%D0%BE%D0%B2)
 
@@ -62,5 +71,7 @@
 > * [**Скачивание модов через лаунчер Minecraft.net**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%BE%D0%B2-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80-Minecraft.net)
 
 > * [**Обновление модов через лаунчер Minecraft.net**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%9E%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%BE%D0%B2-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80-Minecraft.net)
+</details>
+
 ***
 ![](https://cdn.discordapp.com/attachments/312979296648036353/1005909922761936916/contributors.png)
