@@ -1,4 +1,3 @@
-## Do you rose a question - how to install a modpack through MultiMC Launcher?
 ### Follow the instructions below.
 1. [Install MultiMC Launcher](https://multimc.org), after which run it.
 2. On the top right, open the tab «`Profiles`», after which go to in «`Manage Accounts`».
