@@ -1,4 +1,4 @@
-# ![wiki-github](https://user-images.githubusercontent.com/60795989/187763769-8bccf116-e3a7-4508-bfa4-70ea14d6de7d.png)
+# ![](https://user-images.githubusercontent.com/60795989/187764740-ff33d5c5-9d4d-4ee1-8c0f-f235e398e104.png)
 
     ENG: Welcome to Wiki - Valmata. (Wiki recycling)
 
@@ -23,4 +23,4 @@
 > * [**Как установить МодПак через GitHub**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%9A%D0%B0%D0%BA-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%9C%D0%BE%D0%B4%D0%9F%D0%B0%D0%BA-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-GitHub)
 
 ***
-<img src="https://media.discordapp.net/attachments/517734448008134686/871130598251573268/512x5121.png" width="350">
+![](https://cdn.discordapp.com/attachments/312979296648036353/1005909922761936916/contributors.png)
