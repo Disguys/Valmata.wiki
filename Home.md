@@ -1,4 +1,5 @@
-# ![](https://user-images.githubusercontent.com/60795989/187764740-ff33d5c5-9d4d-4ee1-8c0f-f235e398e104.png)
+# ![](https://user-images.githubusercontent.com/60795989/187765170-8984ac27-aa8b-4c62-a08c-c087e4312a17.png)
+
 
     ENG: Welcome to Wiki - Valmata. (Wiki recycling)
 
