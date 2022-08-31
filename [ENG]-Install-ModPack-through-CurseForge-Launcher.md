@@ -1,4 +1,3 @@
-## Do you rose a question - how to install a modpack through CurseForge Launcher?
 ### Follow the instructions below.
 1. [Install CurseForge Launcher](https://download.curseforge.com), after which run it.
 2. Choose a game «`Minecraft`».
