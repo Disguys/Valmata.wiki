@@ -1,6 +1,6 @@
 # ![](https://user-images.githubusercontent.com/60795989/187765849-9c2dce20-33b0-4682-aa32-b229ac797226.png)
 <p align="center">
-<img src="https://i.imgur.com/rV3O601.png" width="500">
+<img src="https://i.imgur.com/rV3O601.png" width="400">
 </p>
 
     ENG: Welcome to Wiki - Valmata. (Wiki recycling)
