@@ -7,7 +7,7 @@
 - `screenshots` - To save your screenshots.
 - `servers.dat` - To save your servers.
 - `options.txt` - To save your options.
-2. Optionally, delete the old version of the assembly.
+2. Optionally, delete the old version of the instance.
 3. On the top left, click «`Add Instance`».
 4. Select a site «`Modrinth`», since CurseForge is not recommended for this launcher.
 5. Enter in the search «`Valmata`», then select a new version of the modpack that suits you and install it.
