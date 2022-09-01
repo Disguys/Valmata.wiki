@@ -2,10 +2,11 @@
 <p align="center">
 <img src="https://i.imgur.com/rV3O601.png" width="500">
 </p>
+
+    ENG: Welcome to Wiki - Valmata. (Wiki recycling)
 <details>
   <summary>English</summary>
 
-    ENG: Welcome to Wiki - Valmata. (Wiki recycling)
 > * [**How do I change cape in the Main Menu**](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BENG%5D-Сhange-capes-in-Main-Menu)
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
@@ -15,10 +16,10 @@
 > * [**How to install ModPack through GitHub**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-How-to-install-ModPack-through-GitHub)
 </details>
 
+    RU: Добро пожаловать в Википедию - Valmata. (Переработка вики)
 <details>
   <summary>Русский</summary>
 
-    RU: Добро пожаловать в Википедию - Valmata. (Переработка вики)
 > * [**Сравнение лаунчеров**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80%D0%BE%D0%B2)
 
 > * [**Список возможно желаемых модов**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%B6%D0%B5%D0%BB%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%BC%D0%BE%D0%B4%D0%BE%D0%B2)
