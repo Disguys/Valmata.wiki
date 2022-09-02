@@ -1,7 +1,7 @@
 Регион | Название сервера | IP Сервера | Иконка сервера |
 |---|---|---|---|
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[Hypixel](https://hypixel.net) | <p align="center">hypixel.net / hypixel.net | <p align="center">![](https://s.namemc.com/i/adbf2b8031965b50.png) |
-| <img align="left" width="64" src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1FA-1F1F8.svg"><img align="right" width="64" src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1EC-1F1E7.svg"> | <p align="center">[CubeCraft](https://www.cubecraft.net) | <p align="center">cubecraft.net / play.cubecraft.net | <p align="center">![](https://s.namemc.com/i/2b4327ee0ad0e780.png) |
+| <p align="center"><img src="https://i.imgur.com/lHYJXdv.png" width="100"></p> | <p align="center">[CubeCraft](https://www.cubecraft.net) | <p align="center">cubecraft.net / play.cubecraft.net | <p align="center">![](https://s.namemc.com/i/2b4327ee0ad0e780.png) |
 | <p align="center">[GommeHD](https://www.gommehd.net) | <p align="center">gommehd.net / play.gommehd.net | <p align="center">![](https://s.namemc.com/i/9bb2f6a71190f936.png) |
 | <p align="center">[Mineplex](https://www.mineplex.com) | <p align="center">eu.mineplex.com / us.mineplex.com | <p align="center">![](https://s.namemc.com/i/7b72e180af2981d6.png) |
 | <p align="center">[MCC Island](https://mccisland.net) | <p align="center">play.mccisland.net | <p align="center">![](https://s.namemc.com/i/ba303fc3544e0220.png) |
