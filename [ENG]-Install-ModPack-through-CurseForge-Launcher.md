@@ -8,7 +8,7 @@
 4. Go to the tab «`Versions`».
 5. Select the version of the modpack that suits you, after which then install her.
 
-![image](https://user-images.githubusercontent.com/60795989/186636245-7d650dee-eaf9-42a9-98a5-991654f32896.png)
+![image](https://user-images.githubusercontent.com/60795989/188277796-55c5ff06-0241-4bae-a107-aa8c23be0de6.png)
 ***
 ### See also:
 > * [**Update ModPack through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-CurseForge-Launcher)
