@@ -1,13 +1,15 @@
-Cписок возможно желаемых модов, которые Вы хотели-бы установить:
-
-> [ItemPhysic Lite](https://www.curseforge.com/minecraft/mc-mods/itemphysic-lite) - Реалистичный дроп предметов на земле.
-
-> [Inventory HUD+](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge) - Показывает ваш инвентарь во время игры и не только.
-
-> [Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d) - Заменяет плоский второй слой скинов версией с 3D-моделированием (Ошибка с EmoteCraft).
+**Cписок возможно желаемых модов, которые также дополнят ваш игровой процесс:**
  
-> [LambdaControls](https://modrinth.com/mod/lambdacontrols) - Добавляет поддержку геймпада в игру.
+> **[MidnightControls](https://modrinth.com/mod/midnightcontrols)** - Мод, который добавляет поддержку геймпада в игру.
 
+> **[ItemPhysic Lite](https://www.curseforge.com/minecraft/mc-mods/itemphysic-lite)** - Мод, который добавляет реалистичный дроп предметов на земле.
+
+> **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Мод, который удаляет прозрачные линии и зазоры по краям предметов.
+
+> **[Inventory HUD+](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge)** - Мод, который показывает прочность вашей брони во время игры и не только.
+
+> **[3D Skin Layers](https://modrinth.com/mod/3dskinlayers)** - Мод, который заменяет плоский второй слой скинов 3D версией (Ошибка с EmoteCraft).
+
+> **[EMI](https://modrinth.com/mod/emi)** - Мод, который показывает все доступные предметы в игре, а также показывает крафты этих предметов.
 ***
-
-Моды будут добавляться.
+### Моды будут добавляться.
