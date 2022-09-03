@@ -1,4 +1,4 @@
- В этом списке содержаться поддерживаемые иконки для серверов используемые в моде [CraftPresence](https://modrinth.com/mod/craftpresence).
+**В этом списке содержаться поддерживаемые иконки для серверов используемые в моде [CraftPresence](https://modrinth.com/mod/craftpresence).**
 ### Если вы хотите добавить иконку для какого-либо сервера, используйте [GitHub Issues](https://github.com/Disguys/Valmata/issues/new/choose).
 Регион | Название сервера | IP Сервера | Иконка сервера |
 |---|---|---|---|
