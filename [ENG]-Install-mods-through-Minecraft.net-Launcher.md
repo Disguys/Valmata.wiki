@@ -9,3 +9,10 @@
 3. Open folder «`.minecraft`».
 4. Open folder «`mods`».
 5. Transfer the mods you need to this folder.
+***
+### See also:
+> * [**Install ModPack through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-Minecraft.net-Launcher)
+
+> * [**Update ModPack through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-Minecraft.net-Launcher)
+
+> * [**Update mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-Minecraft.net-Launcher)
