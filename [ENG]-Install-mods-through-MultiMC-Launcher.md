@@ -10,3 +10,10 @@
 3. Select «`Add`».
 
 ![image](https://user-images.githubusercontent.com/60795989/186957798-e1cb37d6-2520-4c7c-8027-85987c043ce3.png)
+***
+### See also:
+> * [**Install ModPack through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-MultiMC-Launcher)
+
+> * [**Update ModPack through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-MultiMC-Launcher)
+
+> * [**Update mods through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-MultiMC-Launcher)
