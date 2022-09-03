@@ -13,3 +13,10 @@
 6. Click on the button «`Update All Mods`».
 
 ![image](https://user-images.githubusercontent.com/60795989/187006184-ea1293ef-9198-47ec-9675-32069e6a1a05.png)
+***
+### See also:
+> * [**Install ModPack through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-GDLauncher)
+
+> * [**Update ModPack through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-GDLauncher)
+
+> * [**Install mods through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-GDLauncher)
