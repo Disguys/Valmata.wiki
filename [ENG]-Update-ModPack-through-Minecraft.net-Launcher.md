@@ -14,3 +14,10 @@
 6. Unzip the files from the archive to the root folder «`.minecraft`», then confirm the files replacement.
 
 ![Без имени-4 312](https://user-images.githubusercontent.com/60795989/186676862-387d3fed-5746-4d91-b6f6-244116dfa24b.png)
+***
+### See also:
+> * [**Install ModPack through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-Minecraft.net-Launcher)
+
+> * [**Install mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-Minecraft.net-Launcher)
+
+> * [**Update mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-Minecraft.net-Launcher)
