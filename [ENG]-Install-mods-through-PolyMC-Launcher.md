@@ -12,3 +12,10 @@
 5. Select the mods you need, but don't forget to also mark them with the button «`Select mod for download`».
 
 ![image](https://user-images.githubusercontent.com/60795989/186956338-b2ec999a-ae74-4ca8-a5d8-308fd65faadb.png)
+***
+### See also:
+> * [**Install ModPack through PolyMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-PolyMC-Launcher)
+
+> * [**Update ModPack through PolyMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-PolyMC-Launcher)
+
+> * [**Update mods through PolyMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-PolyMC-Launcher)
