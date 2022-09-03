@@ -10,3 +10,10 @@
 4. Open folder «`mods`».
 5. Delete the mods that you plan to update.
 6. Transfer the new versions of mods that you planned to update to this folder.
+***
+### See also:
+> * [**Install ModPack through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-Minecraft.net-Launcher)
+
+> * [**Update ModPack through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-Minecraft.net-Launcher)
+
+> * [**Install mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-Minecraft.net-Launcher)
