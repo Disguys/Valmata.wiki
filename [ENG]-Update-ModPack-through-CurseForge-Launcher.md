@@ -8,3 +8,10 @@
 4. Press the button «`Continue`».
 
 ![image](https://user-images.githubusercontent.com/60795989/188149929-82520bce-6fd5-440f-9102-b5254022c0c6.png)
+***
+### See also:
+> * [**Install ModPack through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-CurseForge-Launcher)
+
+> * [**Install mods through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-CurseForge-Launcher)
+
+> * [**Update mods through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-CurseForge-Launcher)
