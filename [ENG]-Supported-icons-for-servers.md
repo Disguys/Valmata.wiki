@@ -52,3 +52,8 @@ Region | Server Name | Server IP | Server Icon |
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[SubLand RP](https://discord.com/invite/NphbYdb) | <p align="center">54.36.127.228:20022 / play.subland.fun | <p align="center">![](https://s.namemc.com/i/23e9924a801961d0.png) |
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[POLITMINE](https://politmine.ru) | <p align="center">politmine.ru / mc.politmine.ru | <p align="center">![](https://s.namemc.com/i/aedc2f6ec3d3336f.png) |
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[Бискас](https://vk.com/ttwicsur) | <p align="center">play.biskas.ru / biskas.online | <p align="center">![](https://s.namemc.com/i/e0536cf117de7756.png) |
+***
+### See also:
+> * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
+
+> * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
