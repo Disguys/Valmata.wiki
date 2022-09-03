@@ -7,6 +7,7 @@
 <details>
   <summary>English</summary>
 
+
 > * [**How do I change cape in the Main Menu**](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BENG%5D-Сhange-capes-in-Main-Menu)
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
