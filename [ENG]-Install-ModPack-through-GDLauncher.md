@@ -23,5 +23,10 @@
 After that, wait a bit so that these mods are automatically downloaded separately.
 
 ![image](https://user-images.githubusercontent.com/60795989/186453907-76036cf5-a48d-4dfc-9d67-198900b77368.png)
+***
+### See also:
+> * [**Update ModPack through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-GDLauncher)
 
- 
+> * [**Install mods through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-GDLauncher)
+
+> * [**Update mods through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-GDLauncher)
