@@ -16,3 +16,10 @@
 ![image](https://user-images.githubusercontent.com/60795989/186723690-64b223da-748d-4cf4-ae0b-b30867fb64fb.png)
 
 8. Go to «`Instances`», after which install the modpack.
+***
+### See also:
+> * [**Update ModPack through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-ATLauncher)
+
+> * [**Install mods through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-ATLauncher)
+
+> * [**Update mods through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-ATLauncher)
