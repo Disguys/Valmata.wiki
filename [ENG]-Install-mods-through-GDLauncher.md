@@ -12,3 +12,10 @@
 5. Find the mod you need in the search, then click «`⬇️`».
 
 ![image](https://user-images.githubusercontent.com/60795989/186920863-b7e29d49-6b28-4f7f-8f07-c06c32f06816.png)
+***
+### See also:
+> * [**Install ModPack through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-GDLauncher)
+
+> * [**Update ModPack through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-GDLauncher)
+
+> * [**Update mods through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-GDLauncher)
