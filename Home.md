@@ -126,4 +126,3 @@
 </details>
 
 ***
-![](https://cdn.discordapp.com/attachments/312979296648036353/1005909922761936916/contributors.png)
