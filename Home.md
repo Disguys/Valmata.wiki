@@ -3,7 +3,7 @@
 <img src="https://i.imgur.com/rV3O601.png" width="400">
 </p>
 
-    ENG: Welcome to Wiki - Valmata. (Wiki recycling)
+    ENG: Welcome to Wiki - Valmata.
 <details>
   <summary>English</summary>
 
@@ -64,7 +64,7 @@
 > * [**Update mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-Minecraft.net-Launcher)
 </details>
 
-    RU: Добро пожаловать в Википедию - Valmata. (Переработка вики)
+    RU: Добро пожаловать в Википедию - Valmata.
 <details>
   <summary>Русский</summary>
 
