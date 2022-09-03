@@ -18,3 +18,10 @@
 8. Click on the button «`⬇️`», to update the desired mod for you.
 
 ![image](https://user-images.githubusercontent.com/60795989/187065230-72ebc8e2-60f4-4f94-b1a9-c5c82d5229b1.png)
+***
+### See also:
+> * [**Install ModPack through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-CurseForge-Launcher)
+
+> * [**Update ModPack through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-CurseForge-Launcher)
+
+> * [**Install mods through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-CurseForge-Launcher)
