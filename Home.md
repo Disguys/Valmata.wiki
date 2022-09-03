@@ -7,11 +7,11 @@
 <details>
   <summary>English</summary>
 
-> * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
+> * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
 > * [**Сhange capes in Main Menu ⚠️**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-%D0%A1hange-capes-in-Main-Menu)
 
-> * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
+> * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
 
 > * [**Supported icons servers for CraftPresence mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Supported-icons-for-servers)
 #
