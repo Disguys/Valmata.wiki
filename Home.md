@@ -7,13 +7,61 @@
 <details>
   <summary>English</summary>
 
-> * [**How do I change cape in the Main Menu**](https://github.com/Disguys/ModPack-VanillaPlus/wiki/%5BENG%5D-Сhange-capes-in-Main-Menu)
+> * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
+
+> * [**Сhange capes in Main Menu ⚠️**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-%D0%A1hange-capes-in-Main-Menu)
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
-> * [**How to install ModPack through CurseForge**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-How-to-install-ModPack-through-CurseForge)
+> * [**Supported icons servers for CraftPresence mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Supported-icons-for-servers)
+#
+> * [**Install ModPack through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-GDLauncher)
 
-> * [**How to install ModPack through GitHub**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-How-to-install-ModPack-through-GitHub)
+> * [**Update ModPack through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-GDLauncher)
+
+> * [**Install mods through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-GDLauncher)
+
+> * [**Update mods through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-GDLauncher)
+#
+> * [**Install ModPack through PolyMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-PolyMC-Launcher)
+
+> * [**Update ModPack through PolyMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-PolyMC-Launcher)
+
+> * [**Install mods through PolyMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-PolyMC-Launcher)
+
+> * [**Update mods through PolyMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-PolyMC-Launcher)
+#
+> * [**Install ModPack through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-CurseForge-Launcher)
+
+> * [**Update ModPack through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-CurseForge-Launcher)
+
+> * [**Install mods through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-CurseForge-Launcher)
+
+> * [**Update mods through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-CurseForge-Launcher)
+#
+> * [**Install ModPack through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-ATLauncher)
+
+> * [**Update ModPack through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-ATLauncher)
+
+> * [**Install mods through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-ATLauncher)
+
+> * [**Update mods through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-ATLauncher)
+#
+> * [**Install ModPack through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-MultiMC-Launcher)
+
+> * [**Update ModPack through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-MultiMC-Launcher)
+
+> * [**Install mods through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-MultiMC-Launcher)
+
+> * [**Update mods through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-MultiMC-Launcher)
+#
+> * [**Install ModPack through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-Minecraft.net-Launcher)
+
+> * [**Update ModPack through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-Minecraft.net-Launcher)
+
+> * [**Install mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-Minecraft.net-Launcher)
+
+> * [**Update mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-Minecraft.net-Launcher)
 </details>
 
     RU: Добро пожаловать в Википедию - Valmata. (Переработка вики)
@@ -21,6 +69,8 @@
   <summary>Русский</summary>
 
 > * [**Сравнение лаунчеров**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80%D0%BE%D0%B2)
+
+> * [**Смена плащей в главном меню ⚠️**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BF%D0%BB%D0%B0%D1%89%D0%B5%D0%B9-%D0%B2-%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%BC-%D0%BC%D0%B5%D0%BD%D1%8E)
 
 > * [**Список возможно желаемых модов**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%B6%D0%B5%D0%BB%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%BC%D0%BE%D0%B4%D0%BE%D0%B2)
 
