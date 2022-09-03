@@ -52,3 +52,8 @@
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[SubLand RP](https://discord.com/invite/NphbYdb) | <p align="center">54.36.127.228:20022 / play.subland.fun | <p align="center">![](https://s.namemc.com/i/23e9924a801961d0.png) |
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[POLITMINE](https://politmine.ru) | <p align="center">politmine.ru / mc.politmine.ru | <p align="center">![](https://s.namemc.com/i/aedc2f6ec3d3336f.png) |
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[Бискас](https://vk.com/ttwicsur) | <p align="center">play.biskas.ru / biskas.online | <p align="center">![](https://s.namemc.com/i/e0536cf117de7756.png) |
+***
+### Смотрите также:
+> * [**Сравнение лаунчеров**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80%D0%BE%D0%B2)
+
+> * [**Список возможно желаемых модов**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%B6%D0%B5%D0%BB%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%BC%D0%BE%D0%B4%D0%BE%D0%B2)
