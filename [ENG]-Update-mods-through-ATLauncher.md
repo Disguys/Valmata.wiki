@@ -8,4 +8,10 @@
 4. Click on the button «`Check For Updates`».
 
 ![image](https://user-images.githubusercontent.com/60795989/187006448-f4bebb33-752a-4d87-a672-dd51c726c269.png)
+***
+### See also:
+> * [**Install ModPack through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-ATLauncher)
 
+> * [**Update ModPack through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-ATLauncher)
+
+> * [**Install mods through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-ATLauncher)
