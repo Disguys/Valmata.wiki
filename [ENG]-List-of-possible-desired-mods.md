@@ -1,4 +1,4 @@
-**A list of possibly desirable mods that will also complement your gameplay:**
+**List of possibly desirable mods that will also complement your gameplay:**
  
 > **[MidnightControls](https://modrinth.com/mod/midnightcontrols)** - Mod that adds gamepad support to the game.
 
