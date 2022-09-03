@@ -8,3 +8,10 @@
 4. Find the mod you need in the search, after which click button «`Add`».
 
 ![image](https://user-images.githubusercontent.com/60795989/186953023-a0891b99-4586-49ea-84e1-dee190549445.png)
+***
+### See also:
+> * [**Install ModPack through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-ATLauncher)
+
+> * [**Update ModPack through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-ATLauncher)
+
+> * [**Update mods through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-ATLauncher)
