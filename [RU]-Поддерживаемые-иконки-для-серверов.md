@@ -1,3 +1,5 @@
+### В этом списке содержаться поддерживаемые иконки для серверов используемые в моде [CraftPresence](https://modrinth.com/mod/craftpresence).
+### Если вы хотите добавить иконку для какого-либо сервера, используйте [GitHub Issues](https://github.com/Disguys/Valmata/issues/new/choose).
 Регион | Название сервера | IP Сервера | Иконка сервера |
 |---|---|---|---|
 | <p align="center"><img src="https://i.imgur.com/xblmRiH.png" width="100"></p> | <p align="center">[Hypixel](https://hypixel.net) | <p align="center">hypixel.net / hypixel.net | <p align="center">![](https://s.namemc.com/i/adbf2b8031965b50.png) |
