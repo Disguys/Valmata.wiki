@@ -1,4 +1,4 @@
-## ⚠️ In version 1.7, this mod will be removed.
+# ⚠️ In version 1.7, this mod will be removed.
 ### Follow the instructions below.
 
 1. Open options.
