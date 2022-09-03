@@ -19,3 +19,10 @@
 ![image](https://user-images.githubusercontent.com/60795989/186677180-faee6db7-16e7-47bc-ab02-4e7bc42531e5.png)
 
 8. Launch Fabric of version suitable for you.
+***
+### See also:
+> * [**Update ModPack through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-Minecraft.net-Launcher)
+
+> * [**Install mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-Minecraft.net-Launcher)
+
+> * [**Update mods through Minecraft.net Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-Minecraft.net-Launcher)
