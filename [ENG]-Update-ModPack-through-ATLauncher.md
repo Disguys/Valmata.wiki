@@ -18,3 +18,10 @@
 ![image](https://user-images.githubusercontent.com/60795989/188171266-40f6c680-5ac8-420c-ab9d-62fd68ed83e8.png)
 
 6. Transfer the folders that you saved to the new version of the modpack.
+***
+### See also:
+> * [**Install ModPack through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-ATLauncher)
+
+> * [**Install mods through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-ATLauncher)
+
+> * [**Update mods through ATLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-ATLauncher)
