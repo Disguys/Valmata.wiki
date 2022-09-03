@@ -22,4 +22,10 @@
 **In this case, you can download the version of the modpack suitable for you on the website [Modrinth](https://modrinth.com/modpack/valmata/versions), after which import the modpack from the archive in the MultiMC launcher.**
 
 ![image](https://user-images.githubusercontent.com/60795989/186669264-f5b0334d-c16a-4872-a3ed-7778ead31640.png)
+***
+### See also:
+> * [**Update ModPack through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-MultiMC-Launcher)
 
+> * [**Install mods through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-MultiMC-Launcher)
+
+> * [**Update mods through MultiMC Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-MultiMC-Launcher)
