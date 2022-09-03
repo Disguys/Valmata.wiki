@@ -14,3 +14,7 @@
 
 `(⚠️ Item Model Fix may cause performance problems on weak PCs)`
 ***
+### See also:
+> * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
+
+> * [**Supported icons servers for CraftPresence mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Supported-icons-for-servers)
