@@ -37,3 +37,10 @@
 11. We make sure that the raincoat in the main menu has been changed, after which we close the `"Customization Overlay"` with the same keyboard shortcut.
 ***
 **- [List of all available capes for main menu](https://minecraftcapes.net/gallery/special-capes).**
+***
+### See also:
+> * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
+
+> * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
+
+> * [**Supported icons servers for CraftPresence mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Supported-icons-for-servers)
