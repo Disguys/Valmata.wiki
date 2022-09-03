@@ -10,5 +10,7 @@
 
 > **[3D Skin Layers](https://modrinth.com/mod/3dskinlayers)** - Mod that replaces the flat second layer of skins with a 3D version `(⚠️ Bug with EmoteCraft)`.
 
-> **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Mod that removes transparent lines and gaps at the edges of objects `(⚠️ There may be a performance problem on weak PCs)`.
+> **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Mod that removes transparent lines and gaps at the edges of objects.
+
+`(⚠️ Item Model Fix may cause performance problems on weak PCs)`
 ***
