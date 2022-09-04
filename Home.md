@@ -7,6 +7,8 @@
 <details>
   <summary>English</summary>
 
+> * [**Changed Vanilla Options**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Changed-Vanilla-Options)
+
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
 > * [**Сhange capes in Main Menu ⚠️**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-%D0%A1hange-capes-in-Main-Menu)
