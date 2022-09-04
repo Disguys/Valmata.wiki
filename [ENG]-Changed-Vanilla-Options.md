@@ -9,3 +9,10 @@
 | Music | The percentage of music volume in the main menu and during the game. | 100% | 0% |
 | Multiplayer Warning | [Warning during the first login to the multiplayer](https://minecraft.fandom.com/wiki/Multiplayer?file=Multiplayer_disclaimer.png). | On | Off
 | Tutorial Hints | [Tutorial hints during the first login to a singleplayer game or to the server](https://minecraft.fandom.com/wiki/Tutorial_hints). | On | Off |
+***
+### See also:
+> * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
+
+> * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
+
+> * [**Supported icons servers for CraftPresence mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Supported-icons-for-servers)
