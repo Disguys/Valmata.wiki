@@ -7,7 +7,7 @@
 <details>
   <summary>English</summary>
 
-> * [**Changed Vanilla Options**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Changed-Vanilla-Options)
+> * [**Changed vanilla options**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Changed-vanilla-options)
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
