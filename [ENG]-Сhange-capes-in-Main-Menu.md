@@ -39,6 +39,8 @@
 **- [List of all available capes for main menu](https://minecraftcapes.net/gallery/special-capes).**
 ***
 ### See also:
+> * [**Changed vanilla options**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Changed-vanilla-options)
+
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
 > * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
