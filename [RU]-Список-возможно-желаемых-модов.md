@@ -14,17 +14,18 @@
 
 > **[Extended Clouds](https://www.curseforge.com/minecraft/mc-mods/extended-clouds)** - Мод, который увеличивает дальность облаков вне зависимости от вашей прорисовки.
 
+> **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** - Мод, который служит альтернативой Xaero's Minimap для честной игры.
+
 > **[In-Game Account Switcher](https://modrinth.com/mod/in-game-account-switcher)** - Мод, который добавит возможность менять аккаунты без перезапуска Minecraft.
 
 > **[3D Skin Layers](https://modrinth.com/mod/3dskinlayers)** - Мод, который заменяет плоский второй слой скинов 3D версией `(⚠️ Ошибка с EmoteCraft)`.
 
 > **[EMI](https://modrinth.com/mod/emi)** - Мод, который показывает все доступные предметы в игре, а также показывает крафты этих предметов.
 
-> **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** - Мод, который служит альтернативой Xaero's Minimap для честной игры.
-
 > **[Elytra/Chestplate Swapper](https://www.curseforge.com/minecraft/mc-mods/elytra-chestplate-swapper)** - Мод, который добавляет возможность быстро переключаться между нагрудником и элитрами по нажатию клавиши.
 
 > **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Мод, который удаляет прозрачные линии и зазоры по краям предметов. 
+
 `(⚠️ Может вызывать проблемы с производительностью на слабых ПК)`.
 
 ***
