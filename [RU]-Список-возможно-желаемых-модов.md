@@ -10,6 +10,8 @@
 
 > **[Tooltip Tweaks](https://modrinth.com/mod/tooltiptweaks)** - Мод, который добавляет дополнительные расширенные подсказки.
 
+> **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Мод, который удаляет прозрачные линии и зазоры по краям предметов. 
+
 > **[MidnightControls Extra](https://modrinth.com/mod/midnightcontrols-extra)** - Мод, который открывает дополнительные функции для MidnightControls.
 
 > **[Extended Clouds](https://www.curseforge.com/minecraft/mc-mods/extended-clouds)** - Мод, который увеличивает дальность облаков вне зависимости от вашей прорисовки.
@@ -23,11 +25,8 @@
 > **[EMI](https://modrinth.com/mod/emi)** - Мод, который показывает все доступные предметы в игре, а также показывает крафты этих предметов.
 
 > **[Elytra/Chestplate Swapper](https://www.curseforge.com/minecraft/mc-mods/elytra-chestplate-swapper)** - Мод, который добавляет возможность быстро переключаться между нагрудником и элитрами по нажатию клавиши.
-
-> **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Мод, который удаляет прозрачные линии и зазоры по краям предметов. 
-
-`(⚠️ Может вызывать проблемы с производительностью на слабых ПК)`.
-
+***
+`(⚠️ Item Model Fix может вызывать проблемы с производительностью на слабых ПК)`.
 ***
 ### Смотрите также:
 > * [**Сравнение лаунчеров**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80%D0%BE%D0%B2)
