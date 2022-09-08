@@ -20,7 +20,7 @@
 
 > **[EMI](https://modrinth.com/mod/emi)** - Мод, который показывает все доступные предметы в игре, а также показывает крафты этих предметов.
 
-> **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** - Мод, который служит альтернативой Xaero's Minimap, так как отключены некоторые функции.
+> **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** - Мод, который служит альтернативой Xaero's Minimap для честной игры.
 
 > **[Elytra/Chestplate Swapper](https://www.curseforge.com/minecraft/mc-mods/elytra-chestplate-swapper)** - Мод, который добавляет возможность быстро переключаться между нагрудником и элитрами по нажатию клавиши.
 
