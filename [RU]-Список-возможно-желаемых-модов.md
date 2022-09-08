@@ -12,6 +12,8 @@
 
 > **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Мод, который удаляет прозрачные линии и зазоры по краям предметов. 
 
+> **[Blur](https://modrinth.com/mod/blur-fabric)** - Мод, который добавляет размытие по гауссу к фону всех графических интерфейсов.
+
 > **[MidnightControls Extra](https://modrinth.com/mod/midnightcontrols-extra)** - Мод, который открывает дополнительные функции для MidnightControls.
 
 > **[Extended Clouds](https://www.curseforge.com/minecraft/mc-mods/extended-clouds)** - Мод, который увеличивает дальность облаков вне зависимости от вашей прорисовки.
