@@ -60,6 +60,6 @@ Region | Server Name | Server IP | Server Icon |
 
 > * [**Partial fix for Fresh Animations**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Partial-fix-for-Fresh-Animations)
 
-> * [**Fix conflict with Extended Clouds mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Fix-conflict-with-Extended-Clouds-mod)
-
 > * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
+
+> * [**Fix conflict with Extended Clouds mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Fix-conflict-with-Extended-Clouds-mod)
