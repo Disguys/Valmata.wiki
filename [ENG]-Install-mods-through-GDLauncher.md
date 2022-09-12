@@ -1,4 +1,4 @@
-### Следуйте приведенной ниже инструкции.
+### Follow the instructions below.
 1. Click RMB by instance.
 2. Select «`Manage`».
 
