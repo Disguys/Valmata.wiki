@@ -28,7 +28,9 @@
 
 > **[Elytra/Chestplate Swapper](https://www.curseforge.com/minecraft/mc-mods/elytra-chestplate-swapper)** - Мод, который добавляет возможность быстро переключаться между нагрудником и элитрами по нажатию клавиши.
 ***
-`(⚠️ Item Model Fix может вызывать проблемы с производительностью на слабых ПК)`.
+**`(⚠️ Item Model Fix может вызывать проблемы с производительностью на слабых ПК)`.**
+
+**⚠️ Мод Extended Clouds конфликтует с модом Sodium Extra, [смотрите исправление здесь](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%98%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%BB%D0%B8%D0%BA%D1%82%D0%B0-%D1%81-%D0%BC%D0%BE%D0%B4%D0%BE%D0%BC-Extended-Clouds).**
 ***
 ### Смотрите также:
 > * [**Сравнение лаунчеров**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80%D0%BE%D0%B2)
