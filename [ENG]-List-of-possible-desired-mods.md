@@ -14,7 +14,7 @@
 
 > **[MidnightControls Extra](https://modrinth.com/mod/midnightcontrols-extra)** - Mod that unlocks additional features for MidnightControls.
 
-> **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Mod that removes transparent lines and gaps at the edges of objects.
+> **[Item Model Fix](https://modrinth.com/mod/item-model-fix)** - Mod that removes transparent lines and gaps at the edges of items.
 
 > **[Extended Clouds](https://www.curseforge.com/minecraft/mc-mods/extended-clouds)** - Mod that increases the range of clouds regardless of your render distance.
 
