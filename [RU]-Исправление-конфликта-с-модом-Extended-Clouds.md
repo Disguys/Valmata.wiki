@@ -1,4 +1,4 @@
-**⚠️ Основная проблема заключается в том, что мод [Extended Clouds конфиклует с модом Sodium Extra](https://github.com/FlashyReese/sodium-extra-fabric/issues/229).**
+**⚠️ Основная проблема заключается в том, что мод [Extended Clouds конфликтует с модом Sodium Extra](https://github.com/FlashyReese/sodium-extra-fabric/issues/229).**
 ### Чтобы исправить это, следуйте приведенной ниже инструкции.
 1. Перейдите в корневую папку `.minecraft`, после чего откройте папку `config`.
 2. Откройте файл `sodium-extra.properties`.
