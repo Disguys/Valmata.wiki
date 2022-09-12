@@ -58,4 +58,6 @@ Region | Server Name | Server IP | Server Icon |
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
+> * [**Fix conflict with Extended Clouds mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Fix-conflict-with-Extended-Clouds-mod)
+
 > * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
