@@ -2,7 +2,7 @@
 ### Если вы хотите добавить иконку для какого-либо сервера, используйте [GitHub Issues](https://github.com/Disguys/Valmata/issues/new/choose).
 Регион | Название сервера | IP Сервера | Иконка сервера |
 |---|---|---|---|
-| <p align="center"><img src="https://i.imgur.com/xblmRiH.png" width="100"></p> | <p align="center">[Hypixel](https://hypixel.net) | <p align="center">hypixel.net / hypixel.net | <p align="center">![](https://s.namemc.com/i/adbf2b8031965b50.png) |
+| <p align="center"><img src="https://i.imgur.com/xblmRiH.png" width="100"></p> | <p align="center">[Hypixel](https://hypixel.net) | <p align="center">`hypixel.net / hypixel.net` | <p align="center">![](https://s.namemc.com/i/adbf2b8031965b50.png) |
 | <p align="center"><img src="https://i.imgur.com/xblmRiH.png" width="100"></p> | <p align="center">[CubeCraft](https://www.cubecraft.net) | <p align="center">cubecraft.net / play.cubecraft.net | <p align="center">![](https://s.namemc.com/i/2b4327ee0ad0e780.png) |
 | <p align="center"><img src="https://i.imgur.com/xblmRiH.png" width="100"></p> | <p align="center">[GommeHD](https://www.gommehd.net) | <p align="center">gommehd.net / play.gommehd.net | <p align="center">![](https://s.namemc.com/i/9bb2f6a71190f936.png) |
 | <p align="center"><img src="https://i.imgur.com/xblmRiH.png" width="100"></p> | <p align="center">[Mineplex](https://www.mineplex.com) | <p align="center">eu.mineplex.com / us.mineplex.com | <p align="center">![](https://s.namemc.com/i/7b72e180af2981d6.png) |
