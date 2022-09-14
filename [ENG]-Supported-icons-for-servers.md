@@ -56,7 +56,7 @@ Region | Server Name | Server IP | Server Icon |
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[Makoto](https://www.makotomc.ru) | <p align="center">`vanilla.makotomc.ru` | <p align="center">![](https://s.namemc.com/i/3be1f8379700ff3b.png) |
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[DMC](https://vk.com/dmc.server) | <p align="center">`dmc-minecraft.ru` | <p align="center">![](https://s.namemc.com/i/ab3adc7e402da8bd.png) |
 | <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[POLITMINE](https://politmine.ru) | <p align="center">`politmine.ru / mc.politmine.ru` | <p align="center">![](https://s.namemc.com/i/aedc2f6ec3d3336f.png) |
-| <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[Бискас](https://vk.com/ttwicsur) | <p align="center">`play.biskas.ru / biskas.online` | <p align="center">![](https://s.namemc.com/i/e0536cf117de7756.png) |
+| <p align="center"><img src="https://cdn.jsdelivr.net/npm/openmoji@12.4.0/color/svg/1F1F7-1F1FA.svg" width="60"></p> | <p align="center">[Biskas](https://vk.com/ttwicsur) | <p align="center">`play.biskas.ru / biskas.online` | <p align="center">![](https://s.namemc.com/i/e0536cf117de7756.png) |
 ***
 ### See also:
 > * [**Changed vanilla options**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Changed-vanilla-options)
