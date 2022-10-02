@@ -40,5 +40,3 @@
 > * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
 
 > * [**Fix conflict with Extended Clouds mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Fix-conflict-with-Extended-Clouds-mod)
-
-> * [**Supported icons servers for CraftPresence mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Supported-icons-for-servers)
