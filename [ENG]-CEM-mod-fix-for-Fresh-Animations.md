@@ -1,5 +1,5 @@
 **⚠️ The main issue is that [Custom Entity Models partially supports mob animation](https://github.com/dorianpb/cem/issues/11).**
-### This page contains a complete fix for mob animations from [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations).
+### This page contains a complete fix mob animations for [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations).
 ### Follow the instructions below.
 1. Download the fork version of the Custom Entity Models mod from [**this link**](https://github.com/YoungSoulluoS/cemFork/releases), don't forget to remove the main CEM mod.
 2. Download the alternative fork version of the Fresh Animations resource pack from [**this link**](https://github.com/YoungSoulluoS/Fresh-Animations-CEM-fork/releases).
