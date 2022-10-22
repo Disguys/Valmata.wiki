@@ -1,7 +1,7 @@
 **⚠️ Основная проблема заключается в том, что мод [Custom Entity Models частично поддерживает анимацию мобов](https://github.com/dorianpb/cem/issues/11).**
 ### На этой странице содержится полное исправление анимации мобов из [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations).
 ### Следуйте приведенной ниже инструкции.
-1. Скачайте форк версию мода Custom Entity Models по [**этой ссылке**](https://github.com/YoungSoulluoS/cemFork/releases), не забудьте удалить основной мод CEM.
+1. Скачайте форк версию мода Custom Entity Models по [**этой ссылке**](https://github.com/YoungSoulluoS/cemFork/releases), а также удалите основной мод CEM.
 2. Скачайте альтернативную форк версию ресурспака Fresh Animations по [**этой ссылке**](https://github.com/YoungSoulluoS/Fresh-Animations-CEM-fork/releases).
 3. Переместите данную версию ресурс-пака в папку с наборами ресурсов.
 
