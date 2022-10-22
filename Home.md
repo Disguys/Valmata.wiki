@@ -31,9 +31,9 @@
 
 > * [**Update ModPack through Prism Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-Prism-Launcher)
 
-> * [**Install mods through Prism Launcher~~**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-Prism-Launcher)
+> * [**Install mods through Prism Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-Prism-Launcher)
 
-> * [**Update mods through Prism Launcher~~**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-Prism-Launcher)
+> * [**Update mods through Prism Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-Prism-Launcher)
 #
 > * [**Install ModPack through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-CurseForge-Launcher)
 
