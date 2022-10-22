@@ -1,8 +1,8 @@
 ### Следуйте приведенной ниже инструкции.
 1. Кликните ПКМ по сборке.
-2. Выберите «`Edit`».
+2. Выберите «`Редактировать`».
 
-![image](https://user-images.githubusercontent.com/60795989/197330349-99eb6ae9-2b7a-445c-9e7c-2b2f4d1abf3e.png)
+![image](https://user-images.githubusercontent.com/60795989/197334206-d662cd84-a7aa-4a67-9f65-2a2d25c01c1d.png)
 
 3. Выберите «`Проверить Обновления`».
 
