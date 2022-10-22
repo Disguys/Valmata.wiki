@@ -1,8 +1,8 @@
 ### Следуйте приведенной ниже инструкции.
 1. Кликните ПКМ по сборке.
-2. Выберите «`Просмотреть моды`».
+2. Выберите «`Edit`».
 
-![image](https://user-images.githubusercontent.com/60795989/186903715-032f13ba-2f81-4009-b8cf-ab7869ac6c03.png)
+![image](https://user-images.githubusercontent.com/60795989/197330349-99eb6ae9-2b7a-445c-9e7c-2b2f4d1abf3e.png)
 
 3. Выберите «`Скачать моды`».
 
