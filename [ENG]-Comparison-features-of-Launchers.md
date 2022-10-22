@@ -15,6 +15,6 @@
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
-> * [**Partial fix for Fresh Animations**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Partial-fix-for-Fresh-Animations)
+> * [**CEM mod fix for Fresh Animations**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-CEM-mod-fix-for-Fresh-Animations)
 
 > * [**Fix conflict with Extended Clouds mod**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Fix-conflict-with-Extended-Clouds-mod)
