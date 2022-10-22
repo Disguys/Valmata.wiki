@@ -1,12 +1,11 @@
 **⚠️ Основная проблема заключается в том, что мод [Custom Entity Models частично поддерживает анимацию мобов](https://github.com/dorianpb/cem/issues/11).**
-### На этой странице содержится частичное исправление анимации мобов из [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations).
+### На этой странице содержится полное исправление анимации мобов из [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations).
 ### Следуйте приведенной ниже инструкции.
-1. Скачайте альтернативную версию Fresh Animations по [**этой ссылке**](https://www.curseforge.com/minecraft/texture-packs/fresh-animations/files/3919356).
-2. Переместите данную версию ресурс-пака в папку с наборами ресурсов.
+1. Скачайте форк версию мода Custom Entity Models по [**этой ссылке**](https://github.com/YoungSoulluoS/cemFork/releases), не забудьте удалить основной мод CEM.
+2. Скачайте альтернативную форк версию ресурспака Fresh Animations по [**этой ссылке**](https://github.com/YoungSoulluoS/Fresh-Animations-CEM-fork/releases).
+3. Переместите данную версию ресурс-пака в папку с наборами ресурсов.
 
-![image](https://user-images.githubusercontent.com/60795989/189658354-77f33fb2-a637-4ec4-8638-01e1711c38c8.png)
-
-
+❤ Огромное спасибо разработчику [**YoungSoulluoS**](https://github.com/YoungSoulluoS) за то, что выпустил данный форк в общий доступ для устранения этой проблемы.
 ***
 ### Смотрите также:
 > * [**Сравнение лаунчеров**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80%D0%BE%D0%B2)
