@@ -43,7 +43,7 @@
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
-> * [**Partial fix for Fresh Animations**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Partial-fix-for-Fresh-Animations)
+> * [**CEM mod fix for Fresh Animations**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-CEM-mod-fix-for-Fresh-Animations)
 
 > * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
 
