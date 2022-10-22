@@ -13,7 +13,7 @@
 5. Впишите в поиске «`Valmata`», после чего выберите новую, подходящую для вас версию модпака и установите её.
 6. Перекиньте в новую версию модпака папки, которые вы сохранили.
 
-![image](https://user-images.githubusercontent.com/60795989/186445987-756604fb-86c8-4bcb-8faf-c74d9f9b7491.png)
+![image](https://user-images.githubusercontent.com/60795989/197330083-6af13287-264e-40a5-b7b1-1943db0cbd0a.png)
 ***
 ### Смотрите также:
 > * [**Установка модпака через лаунчер PolyMC**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BC%D0%BE%D0%B4%D0%BF%D0%B0%D0%BA%D0%B0-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80-PolyMC)
