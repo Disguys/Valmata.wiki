@@ -6,7 +6,7 @@
 
 3. Выберите «`Скачать моды`».
 
-![image](https://user-images.githubusercontent.com/60795989/186904435-0475bcec-b6b8-42c0-8ed1-94607b7a0b8e.png)
+![image](https://user-images.githubusercontent.com/60795989/197330146-19ae4778-1cfc-4b32-9fe0-dba8a02852f2.png)
 
 4. Выберите подходящий для вас сайт «`Modrinth`» или «`CurseForge`».
 5. Выберите нужные для вас моды, но не забудьте также отметить их с мощью кнопки «`Выбрать мод для загрузки`».
