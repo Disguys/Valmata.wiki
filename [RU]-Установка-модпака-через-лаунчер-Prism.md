@@ -2,11 +2,11 @@
 1. [Установите лаунчер Prism](https://prismlauncher.org/download), после чего запустите его.
 2. Справа сверху откройте вкладку «`Профили`», после чего перейдите в «`Управление аккаунтами`».
 
-![image](https://user-images.githubusercontent.com/60795989/186403162-88ee5995-2c29-4ca3-bea6-8cafd34429ad.png)
+![image](https://user-images.githubusercontent.com/60795989/197330436-ba1b31ed-be99-4e35-b224-557784634355.png)
 
 3. Авторизуйтесь в аккаунте.
 
-![image](https://user-images.githubusercontent.com/60795989/186444428-1f8814a4-1783-464f-a495-12d59e6b2fdf.png)
+![image](https://user-images.githubusercontent.com/60795989/197330475-f161e676-3f10-49a9-aba7-e616d175edb3.png)
 
 4. Закройте настройки «`Управления аккаунтами`».
 5. Слева сверху нажмите «`Добавить сборку`».
