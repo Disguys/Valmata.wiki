@@ -13,7 +13,7 @@
 6. Выберите сайт «`Modrinth`», так как CurseForge не рекомендуется использовать для данного лаунчера.
 7. Впишите в поиске «`Valmata`», после чего выберите подходящую для вас версию модпака и установите её.
 
-![image](https://user-images.githubusercontent.com/60795989/186445987-756604fb-86c8-4bcb-8faf-c74d9f9b7491.png)
+![image](https://user-images.githubusercontent.com/60795989/197330066-fc71d9ef-3c2e-4e43-a660-e4c4523d3b57.png)
 ***
 ### Смотрите также:
 > * [**Обновление модпака через лаунчер PolyMC**](https://github.com/Disguys/Valmata/wiki/%5BRU%5D-%D0%9E%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%BF%D0%B0%D0%BA%D0%B0-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BB%D0%B0%D1%83%D0%BD%D1%87%D0%B5%D1%80-PolyMC)
