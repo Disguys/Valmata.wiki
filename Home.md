@@ -27,13 +27,13 @@
 
 > * [**Update mods through GDLauncher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-GDLauncher)
 #
-> * [**❗❗ HACKED ❗❗ ~~Install ModPack through PolyMC Launcher~~**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-PolyMC-Launcher)
+> * [**Install ModPack through Prism Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-Prism-Launcher)
 
-> * [**❗❗ HACKED ❗❗ ~~Update ModPack through PolyMC Launcher~~**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-PolyMC-Launcher)
+> * [**Update ModPack through Prism Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-ModPack-through-Prism-Launcher)
 
-> * [**❗❗ HACKED ❗❗ ~~Install mods through PolyMC Launcher~~**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-PolyMC-Launcher)
+> * [**Install mods through Prism Launcher~~**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-mods-through-Prism-Launcher)
 
-> * [**❗❗ HACKED ❗❗ ~~Update mods through PolyMC Launcher~~**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-PolyMC-Launcher)
+> * [**Update mods through Prism Launcher~~**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Update-mods-through-Prism-Launcher)
 #
 > * [**Install ModPack through CurseForge Launcher**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Install-ModPack-through-CurseForge-Launcher)
 
