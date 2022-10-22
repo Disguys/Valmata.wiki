@@ -11,9 +11,9 @@
 
 > * [**List of possible desired mods**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-List-of-possible-desired-mods)
 
-> * [**CEM mod fix for Fresh Animations**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-CEM-mod-fix-for-Fresh-Animations)
-
 > * [**Сhange capes in Main Menu ⚠️**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-%D0%A1hange-capes-in-Main-Menu)
+
+> * [**CEM mod fix for Fresh Animations**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-CEM-mod-fix-for-Fresh-Animations)
 
 > * [**Comparison features of Launchers**](https://github.com/Disguys/Valmata/wiki/%5BENG%5D-Comparison-features-of-Launchers)
 
