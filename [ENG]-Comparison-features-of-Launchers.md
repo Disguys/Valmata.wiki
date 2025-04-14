@@ -6,7 +6,7 @@
 | Easy pack upgrade | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
 | Easy pack upgrade for newer MC | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
 | Add mods with few clicks | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| Can be used offline | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Can be used offline | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Supports modpacks from CurseForge | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
 | Supports modpacks from Modrinth | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
 ***
